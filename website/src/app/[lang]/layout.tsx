@@ -11,6 +11,7 @@ import ChatFloat from "@/components/ChatFloat";
 import MotionController from "@/components/MotionController";
 import AnalyticsScripts from "@/components/AnalyticsScripts";
 import JsonLd from "@/components/JsonLd";
+import { href, paths } from "@/lib/routes";
 import { organizationLd, websiteLd } from "@/lib/jsonld";
 
 const manrope = Manrope({ subsets: ["latin", "cyrillic"], variable: "--font-manrope", display: "swap" });
@@ -58,17 +59,12 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   return (
     <html lang={lang} className={`${fontVars} no-js`} suppressHydrationWarning>
       <body>
-        {site.analytics.gtm && (
-          <noscript>
-            <iframe src={`https://www.googletagmanager.com/ns.html?id=${site.analytics.gtm}`} height="0" width="0" style={{ display: "none", visibility: "hidden" }} />
-          </noscript>
-        )}
         <Header locale={lang} nav={t.nav} cta={t.home.heroCtaTours} />
         <main id="main">{children}</main>
         <Footer locale={lang} t={t} />
         <ChatFloat labels={{ whatsapp: t.common.writeWhatsapp, instagram: t.common.writeInstagram }} message={`Insta Tour — ${t.forms.leadTypeContact}`} />
         <MotionController />
-        <AnalyticsScripts />
+        <AnalyticsScripts labels={t.consent} privacyHref={href(lang, paths.privacy)} />
         <JsonLd data={[organizationLd(t.meta.siteDescription), websiteLd(lang)]} />
       </body>
     </html>

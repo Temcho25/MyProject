@@ -1,0 +1,3 @@
+{
+  "redirects": [{ "source": "/(.*)", "destination": "https://insta-tour.com/$1", "permanent": true }]
+}

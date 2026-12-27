@@ -3,7 +3,7 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
-import { Marked, type Tokens } from "marked";
+import { Marked, type Token, type Tokens } from "marked";
 import { locales, type Locale } from "@/i18n/locales";
 import { getPhoto, photoAlt } from "./photos";
 import type { TourSlug } from "@/data/tours";
@@ -90,10 +90,10 @@ function renderMarkdown(md: string, locale: Locale) {
         const attrs = external ? ' target="_blank" rel="noopener noreferrer"' : "";
         return `<a href="${escapeAttr(token.href)}"${attrs}>${inner}</a>`;
       },
-      table(this: unknown, token: Tokens.Table) {
+      table(this: { parser: { parseInline: (t: Token[]) => string } }, token: Tokens.Table) {
         // Wrap tables so they scroll horizontally on phones instead of the page.
-        const head = token.header.map((c) => `<th>${c.text}</th>`).join("");
-        const rows = token.rows.map((r) => `<tr>${r.map((c) => `<td>${c.text}</td>`).join("")}</tr>`).join("");
+        const head = token.header.map((c) => `<th>${this.parser.parseInline(c.tokens)}</th>`).join("");
+        const rows = token.rows.map((r) => `<tr>${r.map((c) => `<td>${this.parser.parseInline(c.tokens)}</td>`).join("")}</tr>`).join("");
         return `<div class="prose-table"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
       },
     },

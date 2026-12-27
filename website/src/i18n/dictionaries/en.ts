@@ -5,6 +5,7 @@ const en: Dictionary = {
     siteDescription:
       "Insta Tour — small-group tours of China for 5–7 travellers and private journeys: the Avatar mountains, Harbin, Beijing, Xi'an and Guilin.",
   },
+  consent: { text: "May we count visits with Google and Yandex? It helps us improve the site.", accept: "Yes", decline: "No", more: "Details" },
   nav: {
     home: "Home",
     tours: "Tours",
@@ -198,7 +199,7 @@ const en: Dictionary = {
     instagramText: "Photos and videos from our trips are on Instagram",
   },
   gallery: {
-    seoTitle: "China Photo Gallery: Harbin, Beijing, Zhangjiajie, Guilin | Insta Tour",
+    seoTitle: "China Photos: Harbin, Beijing, Zhangjiajie | Insta Tour",
     seoDescription:
       "Photos of the places on Insta Tour routes: Harbin, Beijing, the Avatar mountains, Zhangjiajie, Guilin, Yangshuo, Chengdu, Chongqing, Xi'an, culture and food.",
     title: "Gallery",
@@ -377,14 +378,14 @@ const en: Dictionary = {
         {
           h: "Who processes it",
           p: [
-            "The website is hosted on Vercel. An enquiry opens as a WhatsApp message that you send to us yourself. Conversations on WhatsApp and Instagram follow those services' own rules.",
+            "The website is hosted by RE:HOST. An enquiry opens as a WhatsApp message that you send to us yourself. Conversations on WhatsApp and Instagram follow those services' own rules.",
             "When organising a trip, some details (such as your name and passport data) may be needed by hotels, carriers and partners in China — only as far as needed for the booking, and only with your consent.",
           ],
         },
         {
           h: "Cookies and analytics",
           p: [
-            "The website may use Google Analytics, Google Tag Manager and Meta Pixel to understand which pages are useful to visitors. You can limit cookies in your browser settings.",
+            "With your consent, the website uses Google Analytics and Yandex Metrica to understand which pages are useful to visitors. Without consent these services are not loaded. To change your choice, clear the site data in your browser settings.",
           ],
         },
         {

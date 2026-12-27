@@ -20,7 +20,6 @@ export default function LegalPage({ locale, t, doc, path }: { locale: Locale; t:
               ))}
             </section>
           ))}
-          <blockquote>{doc.note}</blockquote>
         </div>
       </article>
     </>

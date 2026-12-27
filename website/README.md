@@ -112,3 +112,10 @@ To update:
 1. `npm run build:static` makes `out/` (also `site.zip`).
 2. Push the content of `out/` to the branch `insta-tour-live`.
 3. In the RE:HOST terminal: `curl -fsSL https://codeload.github.com/Temcho25/MyProject/tar.gz/refs/heads/insta-tour-live | tar xz --strip-components=1 -C ~/public_html/insta-tour.com`
+
+## SEO
+- Google Search Console: domain property `insta-tour.com` (verified by a TXT record at Spaceship; keep it). GA4: `G-CZWR1VMCLR`, loaded only after the visitor agrees.
+- Yandex Webmaster is verified by `public/yandex_554e230017ffa620.html`; Metrica number goes into `src/config/site.ts` (`metrica`).
+- IndexNow key: `public/b92ac9c63f5d4c61aca668a8eaa16cbd.txt`. `/llms.txt` and `robots.txt` are generated from the site data.
+- When static pages change, bump `PAGES_UPDATED` in `src/app/sitemap.ts`.
+- `vercel.json` sends the old insta-tour.vercel.app address to insta-tour.com.

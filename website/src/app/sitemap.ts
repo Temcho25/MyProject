@@ -6,7 +6,7 @@ import { href, paths } from "@/lib/routes";
 import { absoluteUrl, languageAlternates } from "@/lib/seo";
 
 /** Date the static pages were last meaningfully edited. Bump when you change them. */
-const PAGES_UPDATED = "2026-11-08";
+const PAGES_UPDATED = "2026-12-27";
 
 export const dynamic = "force-static";
 

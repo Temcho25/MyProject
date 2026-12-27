@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { site } from "@/config/site";
 import { defaultLocale, locales, localeMeta, type Locale } from "@/i18n/locales";
 import { href } from "./routes";
+import { getPhoto } from "./photos";
 
 export const absoluteUrl = (path: string) => `${site.url}${path}`;
 
@@ -43,6 +44,8 @@ export function pageMetadata({
   noindex,
 }: PageMetaInput): Metadata {
   const url = absoluteUrl(href(locale, path));
+  const cover = getPhoto("shanghai-bund-night");
+  image ??= { url: cover.file, width: cover.width, height: cover.height, alt: cover.alt[locale] };
   const images = image ? [{ ...image, url: absoluteUrl(image.url) }] : undefined;
   return {
     title: { absolute: title },

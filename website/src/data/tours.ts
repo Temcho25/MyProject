@@ -878,7 +878,7 @@ export const tours: Tour[] = [
         programmeFaq.ka,
       ],
     },
-    relatedArticles: ["first-trip-to-china-guide", "china-high-speed-trains-guide", "chongqing-travel-guide", "group-vs-private-china-tour"],
+    relatedArticles: ["beihai-weizhou-island-guide", "shanghai-travel-guide", "changsha-travel-guide", "china-tour-price-from-georgia"],
   },
 ];
 

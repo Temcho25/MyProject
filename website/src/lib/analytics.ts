@@ -1,5 +1,7 @@
 "use client";
 
+import { site } from "@/config/site";
+
 /**
  * One call for every conversion event. Sends to whichever tools are
  * configured (GA4 via gtag, GTM via dataLayer, Meta Pixel via fbq).
@@ -16,6 +18,7 @@ declare global {
     dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
     fbq?: (...args: unknown[]) => void;
+    ym?: (...args: unknown[]) => void;
   }
 }
 
@@ -31,6 +34,7 @@ export function track(event: string, params: Params = {}) {
   try {
     if (window.gtag) window.gtag("event", event, params);
     else if (window.dataLayer) window.dataLayer.push({ event, ...params });
+    if (window.ym && site.analytics.metrica) window.ym(Number(site.analytics.metrica), "reachGoal", event, params);
     const meta = META_EVENTS[event];
     if (window.fbq && meta) window.fbq("track", meta, params);
   } catch {

@@ -1,7 +1,7 @@
 import { site, socialLinks } from "@/config/site";
 import type { Locale } from "@/i18n/locales";
 import { localeMeta } from "@/i18n/locales";
-import type { Tour } from "@/data/tours";
+import { tours, type Tour } from "@/data/tours";
 import { absoluteUrl } from "./seo";
 import { href, paths } from "./routes";
 import { getPhoto } from "./photos";
@@ -34,6 +34,16 @@ export function organizationLd(description: string) {
     url: absoluteUrl("/"),
     logo: absoluteUrl(site.logo),
     description,
+    ...(site.contacts.phone ? { telephone: site.contacts.phone } : {}),
+    knowsLanguage: ["ru", "en", "ka"],
+    knowsAbout: ["Group tours to China", "Private tours to China", ...tours.map((t) => t.title.en)],
+    makesOffer: tours.map((t) => ({
+      "@type": "Offer",
+      price: t.priceUsd,
+      priceCurrency: "USD",
+      url: absoluteUrl(href("ru", paths.tour(t.slug))),
+      itemOffered: { "@type": "TouristTrip", name: t.title.ru },
+    })),
     sameAs: socialLinks().map(([, url]) => url),
     ...(contactPoint ? { contactPoint } : {}),
   };

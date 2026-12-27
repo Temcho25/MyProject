@@ -34,8 +34,9 @@ export const site = {
     facebook: clean(process.env.NEXT_PUBLIC_FACEBOOK_URL),
   },
   analytics: {
-    ga4: clean(process.env.NEXT_PUBLIC_GA4_ID),
+    ga4: clean(process.env.NEXT_PUBLIC_GA4_ID) || "G-CZWR1VMCLR",
     gtm: clean(process.env.NEXT_PUBLIC_GTM_ID),
+    metrica: clean(process.env.NEXT_PUBLIC_METRICA_ID),
     metaPixel: clean(process.env.NEXT_PUBLIC_META_PIXEL_ID),
     gscVerification: clean(process.env.NEXT_PUBLIC_GSC_VERIFICATION),
   },
