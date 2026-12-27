@@ -7,4 +7,4 @@
 :HL["/_next/static/media/fdbf446d127afa2d-s.p.1xjn85gt7t6qs.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"ka","s":["api","llms.txt"]},"h":65584,"c":"$Q2"}]]
-0:{"b":"Y32nfKevV08-ajHXIGmKc","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"32jVLdTo_7hrhmcgZMMNP","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
