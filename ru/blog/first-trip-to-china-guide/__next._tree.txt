@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/2gbrtnmzvd2vt.css","style"]
+:HL["/_next/static/chunks/0f7p0y1ed61by.css","style"]
 :HL["/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,5 +8,5 @@
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"first-trip-to-china-guide","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"blog","h":131136,"c":"$Q3"}]]
-1:[["children",{"s":{"n":"lang","t":"d","k":"ru","s":["api"]},"h":196656,"c":"$Q2"}]]
-0:{"b":"NjVyrSb2t3wGJ1R9DnHDm","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"lang","t":"d","k":"ru","s":["api","llms.txt"]},"h":196656,"c":"$Q2"}]]
+0:{"b":"_w88SvqlOlJbczdv-DlVs","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

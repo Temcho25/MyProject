@@ -2,5 +2,19 @@ User-Agent: *
 Allow: /
 Disallow: /api/
 
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: Claude-User
+User-Agent: Claude-SearchBot
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: YandexAdditional
+User-Agent: meta-externalagent
+Allow: /
+
 Host: https://insta-tour.com
 Sitemap: https://insta-tour.com/sitemap.xml
