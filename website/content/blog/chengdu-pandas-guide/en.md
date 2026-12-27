@@ -85,7 +85,7 @@ Dishes to try:
 
 If you do not handle spice well, learn to say "wei la" (mildly spicy) or "bu la" (not spicy). Restaurants are usually happy to adjust.
 
-![Sichuan hot pot with red broth](photo:chinese-hotpot)
+![Cooking the spicy red base for hot pot](photo:chinese-hotpot)
 
 ## How many days do you need in Chengdu?
 

@@ -36,7 +36,7 @@ updated: 2026-11-08
 
 ## რა ვნახოთ ხარბინში
 
-![თოვლის ქანდაკება მზის კუნძულზე, ხარბინი](photo:harbin-snow-sculpture)
+![ხარბინის ყინულის პარკი ზემოდან](photo:harbin-snow-sculpture)
 
 ### Ice and Snow World
 

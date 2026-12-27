@@ -46,7 +46,7 @@ Near the old town of **Xingping**, the river bends past a group of peaks reflect
 
 The **Yulong River** is a smaller, calmer tributary of the Li. A ride on a bamboo raft, poled by a local boatman, takes you past fields, peaks and old stone bridges, including the centuries-old **Yulong (Dragon) Bridge**. It is slow, quiet and one of the most relaxing things you can do here.
 
-![Bamboo rafts on the Yulong River in Yangshuo](photo:yangshuo-yulong-river)
+![Rafts on a misty river among karst peaks](photo:yangshuo-yulong-river)
 
 ### Cycling between the peaks
 

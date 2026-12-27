@@ -14,9 +14,11 @@ export default function Marquee({ words, dark = true, speed = "52s" }: { words: 
   );
   return (
     <div className={`marquee overflow-hidden py-8 md:py-10 ${dark ? "bg-ink" : ""}`} style={{ "--speed": speed } as React.CSSProperties}>
-      <div className="marquee-track">
-        {row(false)}
-        {row(true)}
+      <div className="marquee-fade">
+        <div className="marquee-track">
+          {row(false)}
+          {row(true)}
+        </div>
       </div>
     </div>
   );

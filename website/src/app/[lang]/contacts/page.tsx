@@ -26,11 +26,11 @@ export default async function ContactsPage({ params }: Props) {
   const c = t.contacts;
   const wa = whatsappLink(`Insta Tour — ${t.forms.leadTypeContact}`);
   const rows = [
-    { icon: WhatsAppIcon, label: c.whatsapp, value: wa ? `+${site.contacts.whatsapp}` : "", href: wa ?? "" },
+    { icon: WhatsAppIcon, label: c.whatsapp, value: wa ? site.contacts.phone : "", href: wa ?? "" },
     { icon: Phone, label: c.phone, value: site.contacts.phone, href: site.contacts.phone ? `tel:${site.contacts.phone.replace(/[^\d+]/g, "")}` : "" },
     { icon: Mail, label: c.email, value: site.contacts.email, href: site.contacts.email ? `mailto:${site.contacts.email}` : "" },
     { icon: InstagramIcon, label: "Instagram", value: "@" + (site.social.instagram.match(/instagram\.com\/([^/?#]+)/)?.[1] ?? "instatour"), href: instagramDm() },
-  ];
+  ].filter((r) => r.value && r.href);
 
   return (
     <>
@@ -43,13 +43,9 @@ export default async function ContactsPage({ params }: Props) {
                 <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-red-soft text-red"><r.icon /></span>
                 <div className="min-w-0">
                   <p className="text-xs font-bold uppercase tracking-widest text-muted">{r.label}</p>
-                  {r.value && r.href ? (
                     <a href={r.href} target={r.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" className="mt-1 block truncate text-lg font-semibold hover:text-red" data-track-label="contacts-page">
                       {r.value}
                     </a>
-                  ) : (
-                    <p className="mt-1 text-muted">{c.notConfigured}</p>
-                  )}
                 </div>
               </li>
             ))}

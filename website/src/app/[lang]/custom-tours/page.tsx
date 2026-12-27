@@ -84,7 +84,7 @@ export default async function CustomToursPage({ params }: Props) {
         <div className="container-x relative grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <SectionHeading eyebrow={t.nav.custom} title={c.formTitle} lead={c.formLead} dark />
-            <a href={chat.url} target="_blank" rel="noopener noreferrer" className={`btn mt-8 text-white reveal ${chat.kind === "whatsapp" ? "!bg-[#25D366]" : "btn-red"}`} data-track-label="custom-page">
+            <a href={chat.url} target="_blank" rel="noopener noreferrer" className={`btn mt-8 reveal ${chat.kind === "whatsapp" ? "btn-wa" : "btn-red"}`} data-track-label="custom-page">
               {chat.kind === "whatsapp" ? <WhatsAppIcon /> : <InstagramIcon />}
               {chat.kind === "whatsapp" ? t.common.writeWhatsapp : t.common.writeInstagram}
             </a>

@@ -76,7 +76,7 @@ export default async function PostPage({ params }: Props) {
         <figure className="wipe relative aspect-[16/9] overflow-hidden rounded-[var(--radius)] md:aspect-[21/9]">
           <Photo k={post.cover} locale={locale} sizes="(min-width: 1240px) 1200px, 100vw" priority />
         </figure>
-        <p className="mt-2 text-right text-xs text-muted">© {cover.author}, {cover.license}, Wikimedia Commons</p>
+        <p className="mt-2 text-right text-xs text-muted">© {cover.author}, {cover.license}</p>
       </div>
 
       <div className="container-x grid gap-12 py-14 lg:grid-cols-12">

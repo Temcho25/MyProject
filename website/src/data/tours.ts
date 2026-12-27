@@ -1,7 +1,7 @@
 import type { Locale, Localized } from "@/i18n/locales";
 
 /**
- * The three fixed-departure group tours.
+ * The fixed-departure group tours.
  * Price and duration are the source of truth for the whole site
  * (cards, tour pages, structured data, forms). Change them only here.
  *
@@ -12,12 +12,15 @@ import type { Locale, Localized } from "@/i18n/locales";
 export type TourSlug =
   | "china-grand-tour-13-days"
   | "winter-china-harbin-12-days"
-  | "china-nature-zhangjiajie-guilin-7-days";
+  | "china-nature-zhangjiajie-guilin-7-days"
+  | "shanghai-changsha-beihai-weizhou";
 
 export type RouteStop = {
   city: Localized;
   note: Localized;
   photo: string;
+  /** Days spent in this place, when agreed. */
+  days?: number;
 };
 
 export type Tour = {
@@ -26,6 +29,8 @@ export type Tour = {
   priceUsd: number;
   season: "all" | "winter";
   cover: string;
+  /** Optional wide film on the tour page: public/video/<film>.mp4 + poster in images/clips. */
+  film?: string;
   gallery: string[];
   route: RouteStop[];
   title: Localized;
@@ -121,7 +126,7 @@ export const tours: Tour[] = [
     priceUsd: 1800,
     season: "all",
     cover: "zhangjiajie-pillars",
-    gallery: ["avatar-mountains", "chengdu-panda", "chongqing-hongyadong", "terracotta-army", "changsha-orange-isle", "xian-city-wall"],
+    gallery: ["zhangjiajie-day", "panda-cubs", "chongqing-skyline", "terracotta-pit", "chengdu-street", "xian-city-wall", "chinese-hotpot", "zhangjiajie-blue", "xian-bell-tower"],
     route: [
       {
         city: { ru: "Чанша", en: "Changsha", ka: "ჩანშა" },
@@ -321,8 +326,8 @@ export const tours: Tour[] = [
     days: 12,
     priceUsd: 2200,
     season: "winter",
-    cover: "harbin-ice-festival",
-    gallery: ["great-wall-winter", "forbidden-city", "shaolin-temple", "terracotta-army", "harbin-st-sophia", "longmen-grottoes"],
+    cover: "harbin-snow-sculpture",
+    gallery: ["harbin-ice-festival", "forbidden-city-snow", "harbin-st-sophia", "terracotta-pit", "longmen-buddha", "xian-bell-tower", "temple-of-heaven", "great-wall", "big-wild-goose-pagoda"],
     route: [
       {
         city: { ru: "Харбин", en: "Harbin", ka: "ხარბინი" },
@@ -526,7 +531,7 @@ export const tours: Tour[] = [
     priceUsd: 1450,
     season: "all",
     cover: "li-river",
-    gallery: ["zhangjiajie-pillars", "avatar-mountains", "tianmen-mountain", "yangshuo-karst", "yangshuo-yulong-river", "guilin-karst"],
+    gallery: ["li-river-sunset", "avatar-mountains", "tianmen-mountain", "li-river-fisherman", "yangshuo-yulong-river", "zhangjiajie-mist", "tianmen-cableway", "zhangjiajie-blue", "zhangjiajie-day"],
     route: [
       {
         city: { ru: "Чанша", en: "Changsha", ka: "ჩანშა" },
@@ -713,6 +718,167 @@ export const tours: Tour[] = [
       "china-high-speed-trains-guide",
       "group-vs-private-china-tour",
     ],
+  },
+  {
+    slug: "shanghai-changsha-beihai-weizhou",
+    days: 13,
+    priceUsd: 2350,
+    season: "all",
+    cover: "shanghai-bridge-night",
+    film: "weizhou-film",
+    gallery: ["weizhou-sunset", "shanghai-old-town", "shanghai-neon", "weizhou-church", "changsha-bridge", "beihai-sea", "shanghai-bund-night", "weizhou-cliffs", "weizhou-bay"],
+    route: [
+      {
+        city: { ru: "Шанхай", en: "Shanghai", ka: "შანხაი" },
+        note: { ru: "Небоскрёбы Пудуна, набережная Вайтань и вечерние огни на реке.", en: "Pudong skyscrapers, the Bund and evening lights on the river.", ka: "პუდუნის ცათამბჯენები, ბუნდის სანაპირო და საღამოს შუქები მდინარეზე." },
+        photo: "shanghai-night",
+        days: 2,
+      },
+      {
+        city: { ru: "Чанша", en: "Changsha", ka: "ჩანშა" },
+        note: { ru: "Столица провинции Хунань: набережные Сянцзяна, острая кухня и ночная жизнь.", en: "The capital of Hunan: Xiangjiang riverside, spicy food and nightlife.", ka: "ჰუნანის პროვინციის დედაქალაქი: სიანძიანის სანაპირო, ცხარე სამზარეულო და ღამის ცხოვრება." },
+        photo: "changsha-night",
+        days: 3,
+      },
+      {
+        city: { ru: "Бэйхай", en: "Beihai", ka: "ბეიხაი" },
+        note: { ru: "Южное море и длинный пляж со светлым песком.", en: "The southern sea and a long beach of pale sand.", ka: "სამხრეთის ზღვა და გრძელი, ღია ფერის ქვიშიანი პლაჟი." },
+        photo: "beihai-beach",
+        days: 3,
+      },
+      {
+        city: { ru: "Вэйчжоу", en: "Weizhou", ka: "ვეიჯოუ" },
+        note: { ru: "Вулканический остров: слоистые скалы, старинный храм и закаты над морем.", en: "A volcanic island with layered cliffs, an old church and sunsets over the sea.", ka: "ვულკანური კუნძული: შრეებრივი კლდეები, ძველი ეკლესია და მზის ჩასვლა ზღვაზე." },
+        photo: "weizhou-coast",
+        days: 2,
+      },
+    ],
+    title: { ru: "Шанхай, Чанша и южное море", en: "Shanghai, Changsha & the Southern Sea", ka: "შანხაი, ჩანშა და სამხრეთის ზღვა" },
+    short: { ru: "Огни мегаполисов, пляжи Бэйхая и остров Вэйчжоу", en: "Big-city lights, Beihai beaches and Weizhou Island", ka: "მეგაპოლისების შუქები, ბეიხაის პლაჟები და კუნძული ვეიჯოუ" },
+    tagline: { ru: "От небоскрёбов Шанхая до вулканического острова", en: "From Shanghai skyscrapers to a volcanic island", ka: "შანხაის ცათამბჯენებიდან ვულკანურ კუნძულამდე" },
+    seoTitle: { ru: "Тур Шанхай, Чанша, Бэйхай и Вэйчжоу — $2 350 | Insta Tour", en: "Shanghai, Changsha, Beihai & Weizhou Tour — $2,350 | Insta Tour", ka: "ტური შანხაი, ჩანშა, ბეიხაი, ვეიჯოუ — $2 350 | Insta Tour" },
+    seoDescription: { ru: "Тур в Китай с морем: Шанхай, Чанша, пляжи Бэйхая и остров Вэйчжоу. $2 350 с человека, группа 5–7 человек, отели, питание и переезды включены.", en: "China tour with the sea: Shanghai, Changsha, Beihai beaches and Weizhou Island. $2,350 per person, 5–7 travellers, hotels, meals and transfers included.", ka: "ტური ჩინეთში ზღვით: შანხაი, ჩანშა, ბეიხაის პლაჟები და კუნძული ვეიჯოუ. $2 350, ჯგუფი 5–7 კაცი, სასტუმრო, კვება და გადაადგილება შედის." },
+    intro: {
+      ru: [
+        "Два дня в Шанхае: набережная Вайтань, небоскрёбы Пудуна и город, который вечером светится по обоим берегам реки. Затем три дня в Чанше, где острая хунаньская кухня и улицы не засыпают допоздна.",
+        "После мегаполисов вас ждёт море. Три дня в Бэйхае на южном побережье и два дня на острове Вэйчжоу с вулканическими скалами, старинным храмом и закатами над водой.",
+        "Это маршрут для тех, кто хочет в одной поездке и город будущего, и отдых у моря. Проживание, трёхразовое питание, все переезды внутри Китая и гид-переводчик включены.",
+      ],
+      en: [
+        "Two days in Shanghai: the Bund, the Pudong skyscrapers and a city that lights up on both banks of the river. Then three days in Changsha, with spicy Hunan food and streets that stay awake late.",
+        "After the big cities comes the sea: three days in Beihai on the southern coast and two days on Weizhou Island, with volcanic cliffs, an old church and sunsets over the water.",
+        "This route is for those who want the city of the future and a seaside break in one trip. Hotels, three meals a day, all travel inside China and a guide-interpreter are included.",
+      ],
+      ka: [
+        "ორი დღე შანხაიში: ბუნდის სანაპირო, პუდუნის ცათამბჯენები და ქალაქი, რომელიც საღამოს მდინარის ორივე ნაპირზე ანათებს. შემდეგ სამი დღე ჩანშაში, სადაც ცხარე ჰუნანური სამზარეულოა და ქუჩებს გვიანობამდე არ სძინავს.",
+        "მეგაპოლისების შემდეგ ზღვა გელით: სამი დღე ბეიხაიში, სამხრეთ სანაპიროზე, და ორი დღე კუნძულ ვეიჯოუზე, სადაც ვულკანური კლდეები, ძველი ეკლესია და ზღვაზე მზის ჩასვლაა.",
+        "ეს მარშრუტი მათთვისაა, ვისაც ერთ მოგზაურობაში მომავლის ქალაქიც უნდა და ზღვაზე დასვენებაც. სასტუმრო, სამჯერადი კვება, ჩინეთის შიგნით ყველა გადაადგილება და გიდ-თარჯიმანი შედის ფასში.",
+      ],
+    },
+    highlights: {
+      ru: [
+        "Ночной Шанхай и небоскрёбы Пудуна",
+        "Чанша и острая хунаньская кухня",
+        "Пляжи Бэйхая",
+        "Вулканический остров Вэйчжоу",
+        "Закаты над южным морем",
+      ],
+      en: [
+        "Shanghai at night and the Pudong skyline",
+        "Changsha and spicy Hunan food",
+        "Beihai beaches",
+        "The volcanic island of Weizhou",
+        "Sunsets over the southern sea",
+      ],
+      ka: [
+        "ღამის შანხაი და პუდუნის ცათამბჯენები",
+        "ჩანშა და ცხარე ჰუნანური სამზარეულო",
+        "ბეიხაის პლაჟები",
+        "ვულკანური კუნძული ვეიჯოუ",
+        "მზის ჩასვლა სამხრეთის ზღვაზე",
+      ],
+    },
+    included: {
+      ru: [
+        "Проживание в отелях",
+        "Трёхразовое питание",
+        "Внутренние авиаперелёты при необходимости",
+        "Скоростные поезда",
+        "Внутренние трансферы",
+        "Паром на остров Вэйчжоу и обратно",
+        "Входные билеты на основные достопримечательности по программе",
+        "Гид-переводчик",
+        "Сопровождение группы",
+        "Организация путешествия",
+      ],
+      en: [
+        "Hotel accommodation",
+        "Three meals a day",
+        "Domestic flights where needed",
+        "High-speed trains",
+        "Ground transfers inside China",
+        "Ferry to Weizhou Island and back",
+        "Entrance tickets to the main sights in the programme",
+        "Guide-interpreter",
+        "Tour leader accompanying the group",
+        "Trip organisation",
+      ],
+      ka: [
+        "განთავსება სასტუმროებში",
+        "სამჯერადი კვება",
+        "შიდა ავიაფრენები საჭიროების შემთხვევაში",
+        "ჩქაროსნული მატარებლები",
+        "შიდა ტრანსფერები",
+        "ბორანი კუნძულ ვეიჯოუზე და უკან",
+        "შესასვლელი ბილეთები პროგრამის მთავარ ღირსშესანიშნაობებზე",
+        "გიდ-თარჯიმანი",
+        "ჯგუფის თანხლება",
+        "მოგზაურობის ორგანიზება",
+      ],
+    },
+    notIncluded: notIncludedBase,
+    faq: {
+      ru: [
+        flightFaq.ru,
+        {
+          q: "Когда лучше ехать к морю?",
+          a: "В Бэйхае и на Вэйчжоу тёплый климат. Купаться комфортнее примерно с мая по октябрь. Летом бывает жарко и возможны тайфуны, весной и осенью погода мягче.",
+        },
+        {
+          q: "Как добираются до острова Вэйчжоу?",
+          a: "На пароме из Бэйхая, билеты включены в стоимость. Паромы зависят от погоды: при сильном ветре рейсы могут перенести, тогда порядок программы меняется.",
+        },
+        soloFaq.ru,
+        programmeFaq.ru,
+      ],
+      en: [
+        flightFaq.en,
+        {
+          q: "When is the best time for the seaside?",
+          a: "Beihai and Weizhou have a warm climate. Swimming is most comfortable from about May to October. Summers are hot and typhoons are possible, while spring and autumn are milder.",
+        },
+        {
+          q: "How do we get to Weizhou Island?",
+          a: "By ferry from Beihai, tickets included. Ferries depend on the weather: in strong wind they can be rescheduled, and the order of the programme then changes.",
+        },
+        soloFaq.en,
+        programmeFaq.en,
+      ],
+      ka: [
+        flightFaq.ka,
+        {
+          q: "როდის ჯობია ზღვაზე წასვლა?",
+          a: "ბეიხაისა და ვეიჯოუზე თბილი კლიმატია. ცურვა ყველაზე კომფორტულია დაახლოებით მაისიდან ოქტომბრამდე. ზაფხულში ცხელა და შესაძლებელია ტაიფუნები, გაზაფხულსა და შემოდგომაზე ამინდი უფრო რბილია.",
+        },
+        {
+          q: "როგორ მოვხვდებით კუნძულ ვეიჯოუზე?",
+          a: "ბორნით ბეიხაიდან, ბილეთები ფასში შედის. ბორნები ამინდზეა დამოკიდებული: ძლიერი ქარის დროს რეისი შეიძლება გადაიტანონ და პროგრამის თანმიმდევრობა შეიცვალოს.",
+        },
+        soloFaq.ka,
+        programmeFaq.ka,
+      ],
+    },
+    relatedArticles: ["first-trip-to-china-guide", "china-high-speed-trains-guide", "chongqing-travel-guide", "group-vs-private-china-tour"],
   },
 ];
 

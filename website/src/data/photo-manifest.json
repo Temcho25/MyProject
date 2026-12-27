@@ -1,0 +1,1208 @@
+[
+  {
+    "key": "zhangjiajie-pillars",
+    "file": "/images/photos/zhangjiajie-pillars.webp",
+    "width": 2560,
+    "height": 1708,
+    "category": "zhangjiajie",
+    "place": "Sandstone pillars of Zhangjiajie",
+    "alt": {
+      "ru": "Каменные столбы Чжанцзяцзе",
+      "en": "Sandstone pillars of Zhangjiajie",
+      "ka": "ჟანძიაძიეს ქვის სვეტები"
+    },
+    "author": "David Tran",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/34683510/",
+    "focal": "center"
+  },
+  {
+    "key": "zhangjiajie-day",
+    "file": "/images/photos/zhangjiajie-day.webp",
+    "width": 2560,
+    "height": 1708,
+    "category": "zhangjiajie",
+    "place": "Zhangjiajie on a clear day",
+    "alt": {
+      "ru": "Чжанцзяцзе в ясный день",
+      "en": "Zhangjiajie on a clear day",
+      "ka": "ჟანძიაძიე მზიან დღეს"
+    },
+    "author": "David Tran",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/34683501/",
+    "focal": "center"
+  },
+  {
+    "key": "zhangjiajie-mist",
+    "file": "/images/photos/zhangjiajie-mist.webp",
+    "width": 2560,
+    "height": 1828,
+    "category": "zhangjiajie",
+    "place": "Morning mist in Zhangjiajie",
+    "alt": {
+      "ru": "Туман в горах Чжанцзяцзе",
+      "en": "Morning mist in Zhangjiajie",
+      "ka": "ნისლი ჟანძიაძიეს მთებში"
+    },
+    "author": "Sunrain L",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/37621083/",
+    "focal": "center"
+  },
+  {
+    "key": "avatar-mountains",
+    "file": "/images/photos/avatar-mountains.webp",
+    "width": 2560,
+    "height": 1708,
+    "category": "avatar",
+    "place": "The Avatar mountains at sunrise",
+    "alt": {
+      "ru": "Горы Аватара на рассвете",
+      "en": "The Avatar mountains at sunrise",
+      "ka": "ავატარის მთები განთიადზე"
+    },
+    "author": "David Tran",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/34683511/",
+    "focal": "center"
+  },
+  {
+    "key": "zhangjiajie-blue",
+    "file": "/images/photos/zhangjiajie-blue.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "avatar",
+    "place": "The Avatar mountains in the haze",
+    "alt": {
+      "ru": "Горы Аватара в дымке",
+      "en": "The Avatar mountains in the haze",
+      "ka": "ავატარის მთები ბურუსში"
+    },
+    "author": "Deimantas Viburys",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/33231934/",
+    "focal": "center"
+  },
+  {
+    "key": "tianmen-mountain",
+    "file": "/images/photos/tianmen-mountain.webp",
+    "width": 2560,
+    "height": 1708,
+    "category": "avatar",
+    "place": "The winding road of Tianmen Mountain",
+    "alt": {
+      "ru": "Серпантин горы Тяньмэнь",
+      "en": "The winding road of Tianmen Mountain",
+      "ka": "ტიანმენის მთის სერპანტინი"
+    },
+    "author": "David Tran",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/34683518/",
+    "focal": "center"
+  },
+  {
+    "key": "tianmen-cableway",
+    "file": "/images/photos/tianmen-cableway.webp",
+    "width": 2560,
+    "height": 1708,
+    "category": "avatar",
+    "place": "Cable car over the valley",
+    "alt": {
+      "ru": "Канатная дорога в горах",
+      "en": "Cable car over the valley",
+      "ka": "საბაგირო გზა მთებში"
+    },
+    "author": "David Tran",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/34683488/",
+    "focal": "center"
+  },
+  {
+    "key": "great-wall",
+    "file": "/images/photos/great-wall.webp",
+    "width": 2560,
+    "height": 1468,
+    "category": "beijing",
+    "place": "The Great Wall of China",
+    "alt": {
+      "ru": "Великая Китайская стена",
+      "en": "The Great Wall of China",
+      "ka": "ჩინეთის დიდი კედელი"
+    },
+    "author": "sanynjez gao",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/38910379/",
+    "focal": "center"
+  },
+  {
+    "key": "great-wall-winter",
+    "file": "/images/photos/great-wall-winter.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "beijing",
+    "place": "The Great Wall in winter",
+    "alt": {
+      "ru": "Великая стена зимой",
+      "en": "The Great Wall in winter",
+      "ka": "დიდი კედელი ზამთარში"
+    },
+    "author": "Harry Huang",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/10363511/",
+    "focal": "bottom"
+  },
+  {
+    "key": "forbidden-city",
+    "file": "/images/photos/forbidden-city.webp",
+    "width": 2560,
+    "height": 1922,
+    "category": "beijing",
+    "place": "The Forbidden City, Beijing",
+    "alt": {
+      "ru": "Запретный город, Пекин",
+      "en": "The Forbidden City, Beijing",
+      "ka": "აკრძალული ქალაქი, პეკინი"
+    },
+    "author": "ravencrow BI",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/39468928/",
+    "focal": "center"
+  },
+  {
+    "key": "forbidden-city-snow",
+    "file": "/images/photos/forbidden-city-snow.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "beijing",
+    "place": "The Forbidden City in the snow",
+    "alt": {
+      "ru": "Запретный город под снегом",
+      "en": "The Forbidden City in the snow",
+      "ka": "აკრძალული ქალაქი თოვლში"
+    },
+    "author": "zhang kaiyv",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/10210659/",
+    "focal": "center"
+  },
+  {
+    "key": "temple-of-heaven",
+    "file": "/images/photos/temple-of-heaven.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "beijing",
+    "place": "The Temple of Heaven, Beijing",
+    "alt": {
+      "ru": "Храм Неба, Пекин",
+      "en": "The Temple of Heaven, Beijing",
+      "ka": "ზეცის ტაძარი, პეკინი"
+    },
+    "author": "Johannes Plenio",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/1423579/",
+    "focal": "top"
+  },
+  {
+    "key": "harbin-ice-festival",
+    "file": "/images/photos/harbin-ice-festival.webp",
+    "width": 2560,
+    "height": 1709,
+    "category": "harbin",
+    "place": "An ice castle in Harbin",
+    "alt": {
+      "ru": "Ледяной замок в Харбине",
+      "en": "An ice castle in Harbin",
+      "ka": "ყინულის ციხე-სიმაგრე ხარბინში"
+    },
+    "author": "李聪明ing",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/35352648/",
+    "focal": "center"
+  },
+  {
+    "key": "harbin-snow-sculpture",
+    "file": "/images/photos/harbin-snow-sculpture.webp",
+    "width": 2560,
+    "height": 1920,
+    "category": "harbin",
+    "place": "Harbin’s ice park from above",
+    "alt": {
+      "ru": "Ледовый парк Харбина с высоты",
+      "en": "Harbin’s ice park from above",
+      "ka": "ხარბინის ყინულის პარკი ზემოდან"
+    },
+    "author": "Kent Zhong",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/9212737/",
+    "focal": "center"
+  },
+  {
+    "key": "harbin-st-sophia",
+    "file": "/images/photos/harbin-st-sophia.webp",
+    "width": 2560,
+    "height": 1714,
+    "category": "harbin",
+    "place": "Saint Sophia Cathedral, Harbin",
+    "alt": {
+      "ru": "Софийский собор, Харбин",
+      "en": "Saint Sophia Cathedral, Harbin",
+      "ka": "წმინდა სოფიას ტაძარი, ხარბინი"
+    },
+    "author": "Da Na",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/30769795/",
+    "focal": "top"
+  },
+  {
+    "key": "terracotta-army",
+    "file": "/images/photos/terracotta-army.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "xian",
+    "place": "The Terracotta Army, Xi’an",
+    "alt": {
+      "ru": "Терракотовая армия, Сиань",
+      "en": "The Terracotta Army, Xi’an",
+      "ka": "ტერაკოტას არმია, სიანი"
+    },
+    "author": "Maciej Cisowski",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/11105685/",
+    "focal": "center"
+  },
+  {
+    "key": "terracotta-pit",
+    "file": "/images/photos/terracotta-pit.webp",
+    "width": 2560,
+    "height": 1696,
+    "category": "xian",
+    "place": "Warriors in the excavation pit, Xi’an",
+    "alt": {
+      "ru": "Воины в раскопе, Сиань",
+      "en": "Warriors in the excavation pit, Xi’an",
+      "ka": "მეომრები გათხრების ადგილზე, სიანი"
+    },
+    "author": "Jan Dvorak",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/34004807/",
+    "focal": "center"
+  },
+  {
+    "key": "xian-city-wall",
+    "file": "/images/photos/xian-city-wall.webp",
+    "width": 2560,
+    "height": 1920,
+    "category": "xian",
+    "place": "Xi’an City Wall at sunset",
+    "alt": {
+      "ru": "Городская стена Сианя на закате",
+      "en": "Xi’an City Wall at sunset",
+      "ka": "სიანის ქალაქის კედელი მზის ჩასვლისას"
+    },
+    "author": "Rain Lü",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/28678711/",
+    "focal": "center"
+  },
+  {
+    "key": "xian-bell-tower",
+    "file": "/images/photos/xian-bell-tower.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "xian",
+    "place": "The Bell Tower, Xi’an",
+    "alt": {
+      "ru": "Колокольная башня, Сиань",
+      "en": "The Bell Tower, Xi’an",
+      "ka": "სამრეკლოს კოშკი, სიანი"
+    },
+    "author": "molin liu",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/20438290/",
+    "focal": "center"
+  },
+  {
+    "key": "big-wild-goose-pagoda",
+    "file": "/images/photos/big-wild-goose-pagoda.webp",
+    "width": 2560,
+    "height": 1576,
+    "category": "xian",
+    "place": "Giant Wild Goose Pagoda, Xi’an",
+    "alt": {
+      "ru": "Большая пагода диких гусей, Сиань",
+      "en": "Giant Wild Goose Pagoda, Xi’an",
+      "ka": "ველური ბატების დიდი პაგოდა, სიანი"
+    },
+    "author": "TAO WANG",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/13998387/",
+    "focal": "center"
+  },
+  {
+    "key": "shaolin-temple",
+    "file": "/images/photos/shaolin-temple.webp",
+    "width": 1280,
+    "height": 960,
+    "category": "culture",
+    "place": "The Pagoda Forest, Shaolin",
+    "alt": {
+      "ru": "Лес пагод, Шаолинь",
+      "en": "The Pagoda Forest, Shaolin",
+      "ka": "პაგოდების ტყე, შაოლინი"
+    },
+    "author": "bdpeterson",
+    "license": "Pixabay Content License",
+    "licenseUrl": "https://pixabay.com/service/license-summary/",
+    "source": "https://pixabay.com/photos/cemetery-shoalin-china-539703/",
+    "focal": "center"
+  },
+  {
+    "key": "longmen-grottoes",
+    "file": "/images/photos/longmen-grottoes.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "culture",
+    "place": "Longmen Grottoes, Luoyang",
+    "alt": {
+      "ru": "Гроты Лунмэнь, Лоян",
+      "en": "Longmen Grottoes, Luoyang",
+      "ka": "ლუნმენის გამოქვაბულები, ლოიანი"
+    },
+    "author": "fei wang",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/34932054/",
+    "focal": "center"
+  },
+  {
+    "key": "longmen-buddha",
+    "file": "/images/photos/longmen-buddha.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "culture",
+    "place": "The Buddha of Longmen Grottoes",
+    "alt": {
+      "ru": "Будда в гротах Лунмэнь",
+      "en": "The Buddha of Longmen Grottoes",
+      "ka": "ბუდა ლუნმენის გამოქვაბულებში"
+    },
+    "author": "Yan Zhang",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/38450607/",
+    "focal": "top"
+  },
+  {
+    "key": "li-river",
+    "file": "/images/photos/li-river.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "guilin",
+    "place": "Li River, Guilin",
+    "alt": {
+      "ru": "Река Ли, Гуйлинь",
+      "en": "Li River, Guilin",
+      "ka": "მდინარე ლი, გუილინი"
+    },
+    "author": "Willian Justen de Vasconcellos",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/36398286/",
+    "focal": "center"
+  },
+  {
+    "key": "li-river-sunset",
+    "file": "/images/photos/li-river-sunset.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "guilin",
+    "place": "Li River from above at sunset",
+    "alt": {
+      "ru": "Река Ли с высоты на закате",
+      "en": "Li River from above at sunset",
+      "ka": "მდინარე ლი ზემოდან, მზის ჩასვლისას"
+    },
+    "author": "Willian Justen de Vasconcellos",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/36535024/",
+    "focal": "center"
+  },
+  {
+    "key": "guilin-karst",
+    "file": "/images/photos/guilin-karst.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "guilin",
+    "place": "Karst mountains of Guilin",
+    "alt": {
+      "ru": "Карстовые горы Гуйлиня",
+      "en": "Karst mountains of Guilin",
+      "ka": "გუილინის კარსტული მთები"
+    },
+    "author": "Willian Justen de Vasconcellos",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/36204285/",
+    "focal": "center"
+  },
+  {
+    "key": "li-river-fisherman",
+    "file": "/images/photos/li-river-fisherman.webp",
+    "width": 2560,
+    "height": 1750,
+    "category": "yangshuo",
+    "place": "Cormorant fisherman on the Li River",
+    "alt": {
+      "ru": "Рыбак с бакланами на реке Ли",
+      "en": "Cormorant fisherman on the Li River",
+      "ka": "მეთევზე მდინარე ლიზე"
+    },
+    "author": "kevin yung",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/35920369/",
+    "focal": "center"
+  },
+  {
+    "key": "yangshuo-karst",
+    "file": "/images/photos/yangshuo-karst.webp",
+    "width": 2560,
+    "height": 1920,
+    "category": "yangshuo",
+    "place": "Karst valleys at sunset",
+    "alt": {
+      "ru": "Долины и карстовые горы на закате",
+      "en": "Karst valleys at sunset",
+      "ka": "კარსტული ხეობები მზის ჩასვლისას"
+    },
+    "author": "WJ Y",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/40905814/",
+    "focal": "center"
+  },
+  {
+    "key": "yangshuo-yulong-river",
+    "file": "/images/photos/yangshuo-yulong-river.webp",
+    "width": 2560,
+    "height": 1572,
+    "category": "yangshuo",
+    "place": "A misty river among karst peaks",
+    "alt": {
+      "ru": "Туманная река среди карстовых гор",
+      "en": "A misty river among karst peaks",
+      "ka": "ნისლიანი მდინარე კარსტულ მთებს შორის"
+    },
+    "author": "YFS Visuals",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/19966000/",
+    "focal": "center"
+  },
+  {
+    "key": "chengdu-panda",
+    "file": "/images/photos/chengdu-panda.webp",
+    "width": 2560,
+    "height": 1920,
+    "category": "chengdu",
+    "place": "Giant panda",
+    "alt": {
+      "ru": "Большая панда",
+      "en": "Giant panda",
+      "ka": "დიდი პანდა"
+    },
+    "author": "Alex Bian",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/38418528/",
+    "focal": "top"
+  },
+  {
+    "key": "panda-cubs",
+    "file": "/images/photos/panda-cubs.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "chengdu",
+    "place": "Pandas at play",
+    "alt": {
+      "ru": "Играющие панды",
+      "en": "Pandas at play",
+      "ka": "მოთამაშე პანდები"
+    },
+    "author": "Ramaz Bluashvili",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/6967900/",
+    "focal": "center"
+  },
+  {
+    "key": "chengdu-street",
+    "file": "/images/photos/chengdu-street.webp",
+    "width": 2560,
+    "height": 1704,
+    "category": "chengdu",
+    "place": "An evening street in Chengdu",
+    "alt": {
+      "ru": "Вечерняя улица Чэнду",
+      "en": "An evening street in Chengdu",
+      "ka": "ჩენდუს ქუჩა საღამოს"
+    },
+    "author": "Vincent Tan",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/33125089/",
+    "focal": "center"
+  },
+  {
+    "key": "chongqing-hongyadong",
+    "file": "/images/photos/chongqing-hongyadong.webp",
+    "width": 2560,
+    "height": 1708,
+    "category": "chongqing",
+    "place": "Hongyadong, Chongqing",
+    "alt": {
+      "ru": "Хунъядун, Чунцин",
+      "en": "Hongyadong, Chongqing",
+      "ka": "ჰონგიადონგი, ჩუნცინი"
+    },
+    "author": "Tom Zhou",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/14785197/",
+    "focal": "center"
+  },
+  {
+    "key": "chongqing-skyline",
+    "file": "/images/photos/chongqing-skyline.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "chongqing",
+    "place": "Chongqing at night",
+    "alt": {
+      "ru": "Ночной Чунцин",
+      "en": "Chongqing at night",
+      "ka": "ღამის ჩუნცინი"
+    },
+    "author": "++ LiN",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/35439708/",
+    "focal": "center"
+  },
+  {
+    "key": "changsha-orange-isle",
+    "file": "/images/photos/changsha-orange-isle.webp",
+    "width": 2560,
+    "height": 1440,
+    "category": "cities",
+    "place": "Changsha at sunset",
+    "alt": {
+      "ru": "Чанша на закате",
+      "en": "Changsha at sunset",
+      "ka": "ჩანშა მზის ჩასვლისას"
+    },
+    "author": "CHINA YU",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/35422110/",
+    "focal": "center"
+  },
+  {
+    "key": "shanghai-bund",
+    "file": "/images/photos/shanghai-bund.webp",
+    "width": 2560,
+    "height": 1437,
+    "category": "cities",
+    "place": "The Bund, Shanghai",
+    "alt": {
+      "ru": "Набережная Вайтань, Шанхай",
+      "en": "The Bund, Shanghai",
+      "ka": "ბუნდის სანაპირო, შანხაი"
+    },
+    "author": "Olivia Cai",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/32062049/",
+    "focal": "center"
+  },
+  {
+    "key": "guangzhou-canton-tower",
+    "file": "/images/photos/guangzhou-canton-tower.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "cities",
+    "place": "Guangzhou at sunset",
+    "alt": {
+      "ru": "Гуанчжоу на закате",
+      "en": "Guangzhou at sunset",
+      "ka": "გუანჯოუ მზის ჩასვლისას"
+    },
+    "author": "Ricky Kwong",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/40748343/",
+    "focal": "center"
+  },
+  {
+    "key": "shenzhen-skyline",
+    "file": "/images/photos/shenzhen-skyline.webp",
+    "width": 2560,
+    "height": 1703,
+    "category": "cities",
+    "place": "The lights of Shenzhen",
+    "alt": {
+      "ru": "Огни Шэньчжэня",
+      "en": "The lights of Shenzhen",
+      "ka": "შენჯენის შუქები"
+    },
+    "author": "Ben Cheung",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/9651234/",
+    "focal": "center"
+  },
+  {
+    "key": "high-speed-train",
+    "file": "/images/photos/high-speed-train.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "culture",
+    "place": "High-speed train",
+    "alt": {
+      "ru": "Скоростной поезд",
+      "en": "High-speed train",
+      "ka": "ჩქაროსნული მატარებელი"
+    },
+    "author": "Sheldon Li",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/28752881/",
+    "focal": "center"
+  },
+  {
+    "key": "chinese-tea",
+    "file": "/images/photos/chinese-tea.webp",
+    "width": 2560,
+    "height": 1708,
+    "category": "culture",
+    "place": "Chinese tea ceremony",
+    "alt": {
+      "ru": "Китайская чайная церемония",
+      "en": "Chinese tea ceremony",
+      "ka": "ჩინური ჩაის ცერემონია"
+    },
+    "author": "Ivan S",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/8952094/",
+    "focal": "center"
+  },
+  {
+    "key": "red-lanterns",
+    "file": "/images/photos/red-lanterns.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "culture",
+    "place": "An old street with red lanterns",
+    "alt": {
+      "ru": "Старая улица с красными фонарями",
+      "en": "An old street with red lanterns",
+      "ka": "ძველი ქუჩა წითელი ფარნებით"
+    },
+    "author": "mingche lee",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/32307515/",
+    "focal": "center"
+  },
+  {
+    "key": "hanfu-lanterns",
+    "file": "/images/photos/hanfu-lanterns.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "culture",
+    "place": "Dancing in traditional hanfu",
+    "alt": {
+      "ru": "Танец в традиционном костюме ханьфу",
+      "en": "Dancing in traditional hanfu",
+      "ka": "ცეკვა ტრადიციულ ჰანფუში"
+    },
+    "author": "新宇 王",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/17510249/",
+    "focal": "center"
+  },
+  {
+    "key": "chinese-hotpot",
+    "file": "/images/photos/chinese-hotpot.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "food",
+    "place": "Spicy hot pot base",
+    "alt": {
+      "ru": "Острая основа для хого",
+      "en": "Spicy hot pot base",
+      "ka": "ჰოთფოთის ცხარე ფუძე"
+    },
+    "author": "开 心",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/39563775/",
+    "focal": "center"
+  },
+  {
+    "key": "chinese-dumplings",
+    "file": "/images/photos/chinese-dumplings.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "food",
+    "place": "Steamed dumplings",
+    "alt": {
+      "ru": "Пельмени на пару",
+      "en": "Steamed dumplings",
+      "ka": "ორთქლზე მომზადებული დამპლინგები"
+    },
+    "author": "Mikhail Nilov",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/8093873/",
+    "focal": "center"
+  },
+  {
+    "key": "street-food",
+    "file": "/images/photos/street-food.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "food",
+    "place": "Street food at a night market",
+    "alt": {
+      "ru": "Уличная еда на ночном рынке",
+      "en": "Street food at a night market",
+      "ka": "ქუჩის საჭმელი ღამის ბაზარზე"
+    },
+    "author": "Tamara G.P",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/40925571/",
+    "focal": "center"
+  },
+  {
+    "key": "shanghai-night",
+    "file": "/images/photos/shanghai-night.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "cities",
+    "place": "Shanghai at night: the Pudong skyline",
+    "alt": {
+      "ru": "Ночной Шанхай, вид на Пудун",
+      "en": "Shanghai at night: the Pudong skyline",
+      "ka": "ღამის შანხაი, პუდუნის ხედი"
+    },
+    "author": "Andras Stefuca",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/38886295/",
+    "focal": "center"
+  },
+  {
+    "key": "shanghai-bund-night",
+    "file": "/images/photos/shanghai-bund-night.webp",
+    "width": 2560,
+    "height": 1670,
+    "category": "cities",
+    "place": "The Bund at night, Shanghai",
+    "alt": {
+      "ru": "Набережная Вайтань ночью, Шанхай",
+      "en": "The Bund at night, Shanghai",
+      "ka": "ბუნდის სანაპირო ღამით, შანხაი"
+    },
+    "author": "guo fengrui",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/30221299/",
+    "focal": "center"
+  },
+  {
+    "key": "shanghai-bridge-night",
+    "file": "/images/photos/shanghai-bridge-night.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "cities",
+    "place": "A bridge and the towers of Shanghai at night",
+    "alt": {
+      "ru": "Мост и башни Шанхая ночью",
+      "en": "A bridge and the towers of Shanghai at night",
+      "ka": "შანხაის ხიდი და კოშკები ღამით"
+    },
+    "author": "Zhengyang TIAN",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/35919938/",
+    "focal": "center"
+  },
+  {
+    "key": "shanghai-old-town",
+    "file": "/images/photos/shanghai-old-town.webp",
+    "width": 2560,
+    "height": 1920,
+    "category": "cities",
+    "place": "Old Shanghai lit up at night",
+    "alt": {
+      "ru": "Старый Шанхай в вечерних огнях",
+      "en": "Old Shanghai lit up at night",
+      "ka": "ძველი შანხაი საღამოს შუქებში"
+    },
+    "author": "Guillaume Kremer",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/37781181/",
+    "focal": "center"
+  },
+  {
+    "key": "shanghai-neon",
+    "file": "/images/photos/shanghai-neon.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "cities",
+    "place": "A neon street in Shanghai",
+    "alt": {
+      "ru": "Неоновая улица Шанхая",
+      "en": "A neon street in Shanghai",
+      "ka": "შანხაის ნეონის ქუჩა"
+    },
+    "author": "Andras Stefuca",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/38886290/",
+    "focal": "center"
+  },
+  {
+    "key": "chongqing-bridge-night",
+    "file": "/images/photos/chongqing-bridge-night.webp",
+    "width": 2560,
+    "height": 1674,
+    "category": "chongqing",
+    "place": "The red bridge in Chongqing at night",
+    "alt": {
+      "ru": "Красный мост в ночном Чунцине",
+      "en": "The red bridge in Chongqing at night",
+      "ka": "წითელი ხიდი ღამის ჩუნცინში"
+    },
+    "author": "Max Zhang",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/40850694/",
+    "focal": "center"
+  },
+  {
+    "key": "chongqing-panorama-night",
+    "file": "/images/photos/chongqing-panorama-night.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "chongqing",
+    "place": "Night panorama of Chongqing",
+    "alt": {
+      "ru": "Панорама ночного Чунцина",
+      "en": "Night panorama of Chongqing",
+      "ka": "ღამის ჩუნცინის პანორამა"
+    },
+    "author": "Liuuu _61",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/32599840/",
+    "focal": "center"
+  },
+  {
+    "key": "chongqing-golden-night",
+    "file": "/images/photos/chongqing-golden-night.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "chongqing",
+    "place": "The golden lights of Chongqing below the bridge",
+    "alt": {
+      "ru": "Золотые огни Чунцина под мостом",
+      "en": "The golden lights of Chongqing below the bridge",
+      "ka": "ჩუნცინის ოქროსფერი შუქები ხიდის ქვეშ"
+    },
+    "author": "Brittany Yang",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/32856724/",
+    "focal": "center"
+  },
+  {
+    "key": "chongqing-river-night",
+    "file": "/images/photos/chongqing-river-night.webp",
+    "width": 2560,
+    "height": 1600,
+    "category": "chongqing",
+    "place": "The Chongqing riverside at night",
+    "alt": {
+      "ru": "Ночная набережная Чунцина",
+      "en": "The Chongqing riverside at night",
+      "ka": "ჩუნცინის სანაპირო ღამით"
+    },
+    "author": "YIYANG LIU",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/32660204/",
+    "focal": "center"
+  },
+  {
+    "key": "canton-tower-night",
+    "file": "/images/photos/canton-tower-night.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "cities",
+    "place": "Canton Tower at night, Guangzhou",
+    "alt": {
+      "ru": "Телебашня Гуанчжоу ночью",
+      "en": "Canton Tower at night, Guangzhou",
+      "ka": "გუანჯოუს ტელეკოშკი ღამით"
+    },
+    "author": "Evon Feng",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/39593128/",
+    "focal": "center"
+  },
+  {
+    "key": "guangzhou-night",
+    "file": "/images/photos/guangzhou-night.webp",
+    "width": 2560,
+    "height": 1440,
+    "category": "cities",
+    "place": "Guangzhou lights over the river",
+    "alt": {
+      "ru": "Огни Гуанчжоу над рекой",
+      "en": "Guangzhou lights over the river",
+      "ka": "გუანჯოუს შუქები მდინარეზე"
+    },
+    "author": "Lywin",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/14230236/",
+    "focal": "center"
+  },
+  {
+    "key": "guangzhou-bridge-night",
+    "file": "/images/photos/guangzhou-bridge-night.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "cities",
+    "place": "A bridge and skyscrapers in Guangzhou",
+    "alt": {
+      "ru": "Мост и небоскрёбы Гуанчжоу",
+      "en": "A bridge and skyscrapers in Guangzhou",
+      "ka": "გუანჯოუს ხიდი და ცათამბჯენები"
+    },
+    "author": "何 夏",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/41694196/",
+    "focal": "center"
+  },
+  {
+    "key": "changsha-night",
+    "file": "/images/photos/changsha-night.webp",
+    "width": 2560,
+    "height": 1920,
+    "category": "cities",
+    "place": "Changsha lit up in the evening",
+    "alt": {
+      "ru": "Чанша в вечерней подсветке",
+      "en": "Changsha lit up in the evening",
+      "ka": "ჩანშა საღამოს განათებაში"
+    },
+    "author": "越过山丘",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/17574438/",
+    "focal": "center"
+  },
+  {
+    "key": "changsha-bridge",
+    "file": "/images/photos/changsha-bridge.webp",
+    "width": 2560,
+    "height": 1562,
+    "category": "cities",
+    "place": "A bridge over the Xiangjiang River, Changsha",
+    "alt": {
+      "ru": "Мост через реку Сянцзян, Чанша",
+      "en": "A bridge over the Xiangjiang River, Changsha",
+      "ka": "ხიდი მდინარე სიანძიანზე, ჩანშა"
+    },
+    "author": "yx b",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/12841259/",
+    "focal": "center"
+  },
+  {
+    "key": "beihai-beach",
+    "file": "/images/photos/beihai-beach.webp",
+    "width": 2560,
+    "height": 1920,
+    "category": "sea",
+    "place": "White sand in Beihai",
+    "alt": {
+      "ru": "Белый пляж Бэйхая",
+      "en": "White sand in Beihai",
+      "ka": "ბეიხაის თეთრი პლაჟი"
+    },
+    "author": "Gatsby Yang",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/36838562/",
+    "focal": "bottom"
+  },
+  {
+    "key": "beihai-sea",
+    "file": "/images/photos/beihai-sea.webp",
+    "width": 2560,
+    "height": 4303,
+    "category": "sea",
+    "place": "The sea in Beihai",
+    "alt": {
+      "ru": "Море в Бэйхае",
+      "en": "The sea in Beihai",
+      "ka": "ზღვა ბეიხაიში"
+    },
+    "author": "Mark5",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/40335945/",
+    "focal": "bottom"
+  },
+  {
+    "key": "weizhou-sunset",
+    "file": "/images/photos/weizhou-sunset.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "sea",
+    "place": "Sunset on Weizhou Island",
+    "alt": {
+      "ru": "Закат на острове Вэйчжоу",
+      "en": "Sunset on Weizhou Island",
+      "ka": "მზის ჩასვლა კუნძულ ვეიჯოუზე"
+    },
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E8%90%BD%E6%97%B6%E5%88%86%E7%9A%84%E6%B6%A0%E6%B4%B2%E5%B2%9B%E6%BB%B4%E6%B0%B4%E4%B8%B9%E5%B1%8F%E6%B5%B7%E6%BB%A9_01.jpg",
+    "focal": "center"
+  },
+  {
+    "key": "weizhou-church",
+    "file": "/images/photos/weizhou-church.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "sea",
+    "place": "The old Catholic church, Weizhou Island",
+    "alt": {
+      "ru": "Старинный католический храм, остров Вэйчжоу",
+      "en": "The old Catholic church, Weizhou Island",
+      "ka": "ძველი კათოლიკური ეკლესია, კუნძული ვეიჯოუ"
+    },
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B6%A0%E6%B4%B2%E5%B2%9B-%E5%9C%A3%E5%A0%82%E6%99%AF%E5%8C%BA%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A0%82_01.jpg",
+    "focal": "center"
+  },
+  {
+    "key": "weizhou-coast",
+    "file": "/images/photos/weizhou-coast.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "sea",
+    "place": "The rocky coast of Weizhou Island",
+    "alt": {
+      "ru": "Скалистый берег острова Вэйчжоу",
+      "en": "The rocky coast of Weizhou Island",
+      "ka": "კუნძულ ვეიჯოუს კლდოვანი სანაპირო"
+    },
+    "author": "Tyin01",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Q30021887-%E6%B6%A0%E6%B4%B2%E5%B2%9B2.jpg",
+    "focal": "center"
+  },
+  {
+    "key": "weizhou-cliffs",
+    "file": "/images/photos/weizhou-cliffs.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "sea",
+    "place": "Layered cliffs on Weizhou Island",
+    "alt": {
+      "ru": "Слоистые скалы острова Вэйчжоу",
+      "en": "Layered cliffs on Weizhou Island",
+      "ka": "კუნძულ ვეიჯოუს შრეებრივი კლდეები"
+    },
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B6%A0%E6%B4%B2%E5%B2%9B-%E6%BB%B4%E6%B0%B4%E4%B8%B9%E5%B1%8F_01.jpg",
+    "focal": "center"
+  },
+  {
+    "key": "weizhou-bay",
+    "file": "/images/photos/weizhou-bay.webp",
+    "width": 2560,
+    "height": 1707,
+    "category": "sea",
+    "place": "A bay on Weizhou Island",
+    "alt": {
+      "ru": "Бухта острова Вэйчжоу",
+      "en": "A bay on Weizhou Island",
+      "ka": "კუნძულ ვეიჯოუს ყურე"
+    },
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E6%B6%A0%E6%B4%B2%E5%B2%9B%E9%B3%84%E9%B1%BC%E5%B1%B1%E4%B8%8A%E7%9C%8B%E5%8D%97%E6%B9%BE_01.jpg",
+    "focal": "center"
+  },
+  {
+    "key": "weizhou-pier",
+    "file": "/images/photos/weizhou-pier.webp",
+    "width": 1920,
+    "height": 1080,
+    "category": "sea",
+    "place": "The Weizhou Island pier from above",
+    "alt": {
+      "ru": "Причал острова Вэйчжоу с высоты",
+      "en": "The Weizhou Island pier from above",
+      "ka": "კუნძულ ვეიჯოუს ნავმისადგომი ზემოდან"
+    },
+    "author": "Prakash Desai",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/video/37082934/",
+    "focal": "center"
+  }
+]

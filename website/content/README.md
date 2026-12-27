@@ -35,6 +35,7 @@ Tour slugs:
 - `china-grand-tour-13-days` — 13 days, $1,800: Changsha, Zhangjiajie (Avatar mountains), Chengdu, Chongqing, Xi'an
 - `winter-china-harbin-12-days` — 12 days, $2,200: Harbin, Beijing, Luoyang, Shaolin, Xi'an
 - `china-nature-zhangjiajie-guilin-7-days` — 7 days, $1,450: Changsha, Zhangjiajie, Guilin, Yangshuo
+- `shanghai-changsha-beihai-weizhou` — 13 days, $2,350: Shanghai, Changsha, Beihai, Weizhou
 
 Other internal pages: `/<lang>/tours/`, `/<lang>/custom-tours/`, `/<lang>/faq/`,
 `/<lang>/contacts/`, `/<lang>/blog/<slug>/`.

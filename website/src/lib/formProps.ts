@@ -10,9 +10,11 @@ export function formProps(locale: Locale) {
   return {
     locale,
     f: getDictionary(locale).forms,
-    tours: tours.map((t) => ({ slug: t.slug, title: `${t.title[locale]} · ${t.days} · $${t.priceUsd}` })),
+    tours: tours.map((t) => ({ slug: t.slug, title: `${t.title[locale]} · ${getDictionary(locale).common.days(t.days)} · $${t.priceUsd}` })),
     privacyHref: href(locale, paths.privacy),
     whatsapp: site.contacts.whatsapp,
     instagramDm: instagramDm(),
+    /** A server channel (Telegram, email, webhook) also gets a copy of every enquiry. */
+    serverCopy: Boolean((process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID) || (process.env.RESEND_API_KEY && process.env.LEAD_EMAIL_TO) || process.env.LEAD_WEBHOOK_URL),
   };
 }

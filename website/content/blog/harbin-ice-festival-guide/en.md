@@ -36,7 +36,7 @@ The season follows the cold. In recent years, Ice and Snow World has typically o
 
 ## What to see in Harbin
 
-![Snow sculpture at Sun Island in Harbin](photo:harbin-snow-sculpture)
+![Harbin’s ice park from above](photo:harbin-snow-sculpture)
 
 ### Harbin Ice and Snow World
 

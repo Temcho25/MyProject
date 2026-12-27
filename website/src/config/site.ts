@@ -14,7 +14,7 @@ function resolveSiteUrl() {
   return "http://localhost:3000";
 }
 
-const whatsappDigits = clean(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER).replace(/\D/g, "");
+const whatsappDigits = (clean(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER) || "+995 595 85 11 81").replace(/\D/g, "");
 
 export const site = {
   name: "Insta Tour",
@@ -23,8 +23,8 @@ export const site = {
   /** Group size for the fixed-departure tours. */
   groupSize: { min: 5, max: 7 },
   contacts: {
-    whatsapp: whatsappDigits, // "" when not configured
-    phone: clean(process.env.NEXT_PUBLIC_PHONE),
+    whatsapp: whatsappDigits,
+    phone: clean(process.env.NEXT_PUBLIC_PHONE) || "+995 595 85 11 81",
     email: clean(process.env.NEXT_PUBLIC_EMAIL),
   },
   social: {

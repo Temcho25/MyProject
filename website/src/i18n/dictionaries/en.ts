@@ -44,6 +44,30 @@ const en: Dictionary = {
     photoCredit: "Photo",
     seeAll: "See all",
   },
+  clips: {
+    title: "China, live",
+    lead: "Short videos from all over the country. Tap any of them to watch it full screen.",
+    note: "Not every place here is on a group route. Any of them can be added to a private trip.",
+    open: "Watch video",
+    prev: "Previous video",
+    next: "Next video",
+    pause: "Pause video",
+    play: "Play video",
+    heroDesktop: ["Zhangjiajie", "Shanghai", "The Great Wall of China", "Chongqing"],
+    heroMobile: ["The Great Wall of China", "Chongqing", "Mountain path", "Harbin"],
+    galleryTitle: "Videos",
+    harbinTitle: "Harbin, the city built from ice",
+    harbinText: "Every winter, palaces and towers of ice rise here. By day they shine in the sun, and after dark they light up from within. The ice festival is the main stop of our winter tour.",
+    harbinReel: "Harbin on video",
+  },
+  nights: {
+    title: "Cities of the future come alive at night",
+    chongqing: { name: "Chongqing", text: "A city on hills where roads run on several levels and the golden facades of Hongyadong shine in the river.", cta: "Tour with Chongqing" },
+    shanghai: { name: "Shanghai", text: "The historic Bund on one side of the river, the Pudong skyscrapers on the other. In the evening both banks light up.", cta: "Tour with Shanghai" },
+    guangzhou: { name: "Guangzhou", text: "The rainbow Canton Tower, river cruises and lights on the Pearl River. Guangzhou can be added to a private trip.", cta: "Plan your own route" },
+    filmTitle: "Weizhou Island",
+    filmText: "A ferry from Beihai takes you to the island. Ahead are two days of sea, cliffs and sunsets.",
+  },
   home: {
     seoTitle: "Insta Tour — Small-Group Tours to China",
     seoDescription:
@@ -56,7 +80,7 @@ const en: Dictionary = {
     heroCtaCustom: "Request a private tour",
     heroScroll: "Scroll",
     popularTitle: "Popular tours",
-    popularLead: "Three routes that show China from different angles: nature, history, modern cities and a winter wonderland.",
+    popularLead: "Four routes that show China from different angles: nature, history, cities of the future, the sea and a winter wonderland.",
     whyTitle: "Why travel with Insta Tour",
     why: [
       { title: "Small groups", text: "5–7 people: a comfortable pace, attention for everyone and none of the coach-tour crowds." },
@@ -98,7 +122,7 @@ const en: Dictionary = {
   tours: {
     seoTitle: "China Tours for Small Groups of 5–7 People | Insta Tour",
     seoDescription:
-      "All Insta Tour China tours: 13 days across China for $1,800, a 12-day winter Harbin tour for $2,200 and 7 days of Zhangjiajie and Guilin for $1,450.",
+      "All Insta Tour China tours: 13 days across China for $1,800, winter Harbin for $2,200, Zhangjiajie and Guilin for $1,450, Shanghai and the sea for $2,350.",
     title: "Tours of China",
     lead: "Small-group journeys for 5–7 people. Hotels, meals, trains, tickets and a tour leader are included; international flights are paid separately.",
     customTeaser: "Didn't find the right route?",
@@ -193,9 +217,10 @@ const en: Dictionary = {
       culture: "Chinese culture",
       food: "Food & daily life",
       cities: "Cities",
+      sea: "Sea & islands",
     },
     creditsTitle: "Photo credits",
-    creditsText: "Photos come from Wikimedia Commons under free licences. Authors and licences are listed below.",
+    creditsText: "Photos come from Pexels, Pixabay and Wikimedia Commons under free licences. Authors and licences are listed below.",
     prev: "Previous photo",
     next: "Next photo",
     open: "Open photo",
@@ -265,7 +290,6 @@ const en: Dictionary = {
     email: "Email",
     social: "Social media",
     formTitle: "Send us a message",
-    notConfigured: "Coming soon",
   },
   forms: {
     name: "Name",
@@ -307,6 +331,12 @@ const en: Dictionary = {
     sendViaWhatsapp: "Send via WhatsApp",
     sendViaInstagram: "Message on Instagram",
     copied: "Enquiry text copied — paste it into your message",
+    waSubmit: "Send via WhatsApp",
+    waTitle: "Now tap “Send” in WhatsApp",
+    waText: "We opened WhatsApp with your enquiry already written. Send the message and we will reply there.",
+    waOpen: "Open WhatsApp again",
+    waEdit: "Edit enquiry",
+    waHint: "Your enquiry opens in WhatsApp with the text ready. You just tap “Send”.",
     again: "Send another",
     leadTypeTour: "Tour enquiry",
     leadTypeCustom: "Private tour",
@@ -321,7 +351,7 @@ const en: Dictionary = {
     privacy: "Privacy policy",
     terms: "Booking terms",
     rights: "All rights reserved.",
-    photoNote: "Photos: Wikimedia Commons, free licences — see the gallery.",
+    photoNote: "Photos and home page film: Pexels, Pixabay, Wikimedia Commons. Authors are listed in the gallery.",
   },
   legal: {
     privacy: {
@@ -347,7 +377,7 @@ const en: Dictionary = {
         {
           h: "Who processes it",
           p: [
-            "The website is hosted on Vercel. Enquiries reach us through connected messaging services (for example a messenger or email). If you message us on WhatsApp or Instagram, those services' own rules apply to the conversation.",
+            "The website is hosted on Vercel. An enquiry opens as a WhatsApp message that you send to us yourself. Conversations on WhatsApp and Instagram follow those services' own rules.",
             "When organising a trip, some details (such as your name and passport data) may be needed by hotels, carriers and partners in China — only as far as needed for the booking, and only with your consent.",
           ],
         },

@@ -36,7 +36,7 @@ updated: 2026-11-08
 
 ## Что посмотреть в Харбине
 
-![Снежная скульптура на острове Солнца в Харбине](photo:harbin-snow-sculpture)
+![Ледовый парк Харбина с высоты](photo:harbin-snow-sculpture)
 
 ### Ice and Snow World
 

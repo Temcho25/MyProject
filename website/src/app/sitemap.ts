@@ -8,6 +8,8 @@ import { absoluteUrl, languageAlternates } from "@/lib/seo";
 /** Date the static pages were last meaningfully edited. Bump when you change them. */
 const PAGES_UPDATED = "2026-11-08";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
   const add = (path: string, priority: number, lastModified = PAGES_UPDATED, available: readonly Locale[] = locales) => {

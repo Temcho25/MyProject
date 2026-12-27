@@ -10,8 +10,8 @@ export default function TourCard({ tour, locale, t, index = 0, priority }: { tou
   return (
     <article className="tour-card reveal group relative flex flex-col overflow-hidden card" style={{ "--d": `${index * 120}ms` } as React.CSSProperties}>
       <Link href={href(locale, paths.tour(tour.slug))} className="absolute inset-0 z-10" aria-label={`${tour.title[locale]} — ${t.common.viewTour}`} />
-      <div className="media relative aspect-[4/3] overflow-hidden">
-        <Photo k={tour.cover} locale={locale} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" priority={priority} />
+      <div className="media relative aspect-[4/3] lg:aspect-[16/10] overflow-hidden">
+        <Photo k={tour.cover} locale={locale} sizes="(min-width: 1240px) 590px, (min-width: 768px) 50vw, 100vw" priority={priority} />
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
         <div className="absolute left-4 top-4 flex gap-2">
           <span className="chip !bg-black/35"><Clock className="w-4 h-4" /> {t.common.days(tour.days)}</span>

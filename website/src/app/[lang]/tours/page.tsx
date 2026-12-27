@@ -34,7 +34,7 @@ export default async function ToursPage({ params }: Props) {
         crumbs={<Breadcrumbs locale={locale} t={t} items={[{ name: t.nav.tours, path: paths.tours }]} />}
       />
       <section className="container-x pb-20">
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           {tours.map((tour, i) => (
             <TourCard key={tour.slug} tour={tour} locale={locale} t={t} index={i} priority={i === 0} />
           ))}

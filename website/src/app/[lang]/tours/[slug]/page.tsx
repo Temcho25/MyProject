@@ -11,6 +11,10 @@ import { touristTripLd } from "@/lib/jsonld";
 import { getPostsBySlugs } from "@/lib/blog";
 import { formProps } from "@/lib/formProps";
 import { primaryChat } from "@/lib/contact";
+import ClipReel from "@/components/ClipReel";
+import LoopVideo from "@/components/LoopVideo";
+import { clipPoster, clipVideo } from "@/data/clips";
+import { reelProps } from "@/lib/clips";
 import Photo from "@/components/Photo";
 import TourCard from "@/components/TourCard";
 import LeadForm from "@/components/LeadForm";
@@ -142,7 +146,7 @@ export default async function TourPage({ params }: Props) {
               <li key={i} className="route-stop relative grid gap-6 pb-14 pl-14 last:pb-0 md:grid-cols-2 md:gap-16 md:pl-0">
                 <span className="node absolute left-[8px] top-2 h-6 w-6 rounded-full border-4 border-white bg-red shadow-[0_0_0_2px_var(--red)] md:left-1/2 md:-translate-x-1/2" style={{ "--d": `${300 + i * 250}ms` } as React.CSSProperties} />
                 <div className={`reveal ${i % 2 ? "md:order-2" : "md:text-right"}`} style={{ "--d": `${i * 120}ms` } as React.CSSProperties}>
-                  <p className="text-sm font-bold text-red">{String(i + 1).padStart(2, "0")}</p>
+                  <p className="text-sm font-bold text-red">{String(i + 1).padStart(2, "0")}{stop.days ? ` · ${t.common.days(stop.days)}` : ""}</p>
                   <h3 className="font-display text-4xl md:text-5xl">{stop.city[locale]}</h3>
                   <p className={`mt-3 text-muted leading-relaxed md:max-w-md ${i % 2 ? "" : "md:ml-auto"}`}>{stop.note[locale]}</p>
                 </div>
@@ -166,6 +170,26 @@ export default async function TourPage({ params }: Props) {
           ))}
         </div>
       </section>
+
+      {/* Aerial film of the island (Shanghai & sea tour only) */}
+      {tour.film && (
+        <section className="relative isolate flex min-h-[520px] items-end overflow-hidden bg-ink text-white md:min-h-[78svh]">
+          <div className="absolute inset-0 -z-20"><LoopVideo src={clipVideo(tour.film)} poster={clipPoster(tour.film)} alt="" sizes="100vw" /></div>
+          <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/75 via-black/10 to-transparent" />
+          <div className="container-x pb-12 md:pb-16">
+            <h2 className="font-display display-lg reveal">{t.nights.filmTitle}</h2>
+            <p className="reveal mt-4 max-w-lg text-lg text-white/90">{t.nights.filmText}</p>
+          </div>
+        </section>
+      )}
+
+      {/* Harbin on video (winter tour only) */}
+      {tour.season === "winter" && (
+        <section className="harbin relative overflow-hidden py-20 text-white md:py-24">
+          <h2 className="container-x font-display display-lg reveal">{t.clips.harbinReel}</h2>
+          <div className="mt-10"><ClipReel {...reelProps(locale, t, "harbin", false)} /></div>
+        </section>
+      )}
 
       {/* Included / not included */}
       <section className="relative overflow-hidden bg-ink py-20 text-white grain md:py-24">
@@ -204,7 +228,7 @@ export default async function TourPage({ params }: Props) {
         <div className="container-x grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <SectionHeading eyebrow={tour.title[locale]} title={t.tour.applyTitle} lead={t.tour.applyText} />
-            <a href={chat.url} target="_blank" rel="noopener noreferrer" className={`btn mt-8 text-white reveal ${chat.kind === "whatsapp" ? "!bg-[#25D366]" : "btn-red"}`} data-track-label={`tour-apply-${tour.slug}`}>
+            <a href={chat.url} target="_blank" rel="noopener noreferrer" className={`btn mt-8 reveal ${chat.kind === "whatsapp" ? "btn-wa" : "btn-red"}`} data-track-label={`tour-apply-${tour.slug}`}>
               {chat.kind === "whatsapp" ? <WhatsAppIcon /> : <InstagramIcon />}
               {chat.kind === "whatsapp" ? t.common.writeWhatsapp : t.common.writeInstagram}
             </a>
@@ -241,7 +265,7 @@ export default async function TourPage({ params }: Props) {
       <section className="bg-white py-20 md:py-24">
         <div className="container-x">
           <SectionHeading eyebrow={t.nav.tours} title={t.tour.related} />
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
+          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {others.map((o, i) => (
               <TourCard key={o.slug} tour={o} locale={locale} t={t} index={i} />
             ))}

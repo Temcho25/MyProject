@@ -111,11 +111,12 @@ Typically **extra**:
 
 ### Fixed group tours
 
-We currently run three small-group routes (prices per person, international flights not included):
+We currently run four small-group routes (prices per person, international flights not included):
 
 - [China Grand Tour, 13 days, $1,800](/en/tours/china-grand-tour-13-days/): Changsha, Zhangjiajie's "Avatar" mountains, Chengdu, Chongqing and Xi'an.
 - [Winter China, 12 days, $2,200](/en/tours/winter-china-harbin-12-days/): Harbin, Beijing, Luoyang, Shaolin and Xi'an.
 - [China Nature, 7 days, $1,450](/en/tours/china-nature-zhangjiajie-guilin-7-days/): Changsha, Zhangjiajie, Guilin and Yangshuo.
+- [Shanghai, Changsha & the Southern Sea, 13 days, $2,350](/en/tours/shanghai-changsha-beihai-weizhou/): Shanghai, Changsha, Beihai and Weizhou Island.
 
 ![Red lanterns on a street in China](photo:red-lanterns)
 

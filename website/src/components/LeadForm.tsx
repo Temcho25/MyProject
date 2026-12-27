@@ -20,6 +20,7 @@ type Props = {
   /** Digits only, "" when WhatsApp is not configured */
   whatsapp: string;
   instagramDm: string;
+  serverCopy: boolean;
   submitLabel?: string;
   dark?: boolean;
 };
@@ -32,7 +33,7 @@ const FIELDS: Record<Variant, string[]> = {
 
 const REQUIRED = ["name", "phone"];
 
-export default function LeadForm({ variant, locale, f, tours, defaultTour, privacyHref, whatsapp, instagramDm, submitLabel, dark }: Props) {
+export default function LeadForm({ variant, locale, f, tours, defaultTour, privacyHref, whatsapp, instagramDm, serverCopy, submitLabel, dark }: Props) {
   const storageKey = `insta-tour:lead:${variant}`;
   const initial = useMemo<Fields>(() => {
     const base: Fields = Object.fromEntries(FIELDS[variant].map((k) => [k, ""]));
@@ -44,7 +45,7 @@ export default function LeadForm({ variant, locale, f, tours, defaultTour, priva
 
   const [values, setValues] = useState<Fields>(initial);
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error" | "fallback">("idle");
+  const [status, setStatus] = useState<"idle" | "sending" | "success" | "whatsapp" | "error" | "fallback">("idle");
   const [copied, setCopied] = useState(false);
   const [hp, setHp] = useState("");
   const startedAt = useRef(Date.now());
@@ -104,6 +105,8 @@ export default function LeadForm({ variant, locale, f, tours, defaultTour, priva
     return lines.join("\n");
   };
 
+  const waUrl = whatsapp ? `https://wa.me/${whatsapp}?text=${encodeURIComponent(messageText())}` : "";
+
   const validate = () => {
     const er: Record<string, string> = {};
     for (const k of REQUIRED) if (!values[k]?.trim()) er[k] = f.required;
@@ -119,10 +122,10 @@ export default function LeadForm({ variant, locale, f, tours, defaultTour, priva
       first?.focus();
       return;
     }
-    setStatus("sending");
-    try {
-      const res = await fetch("/api/lead/", {
+    const post = () =>
+      fetch("/api/lead/", {
         method: "POST",
+        keepalive: true,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           type: variant,
@@ -133,6 +136,23 @@ export default function LeadForm({ variant, locale, f, tours, defaultTour, priva
           elapsed: Date.now() - startedAt.current,
         }),
       });
+
+    // Main channel: WhatsApp opens with the enquiry already written, the visitor taps "send".
+    // It must open inside the click itself, before any await, or browsers block the window.
+    if (waUrl) {
+      if (hp) return;
+      const win = window.open(waUrl, "_blank");
+      if (win) win.opener = null;
+      else window.location.href = waUrl; // in-app browsers (Instagram) block new windows
+      if (serverCopy) post().catch(() => {});
+      track("generate_lead", { form: variant, tour: values.tour || undefined });
+      setStatus("whatsapp");
+      return;
+    }
+
+    setStatus("sending");
+    try {
+      const res = await post();
       if (res.ok) {
         setStatus("success");
         track("generate_lead", { form: variant, tour: values.tour || undefined });
@@ -148,7 +168,6 @@ export default function LeadForm({ variant, locale, f, tours, defaultTour, priva
     }
   };
 
-  const waUrl = whatsapp ? `https://wa.me/${whatsapp}?text=${encodeURIComponent(messageText())}` : "";
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(messageText());
@@ -156,6 +175,20 @@ export default function LeadForm({ variant, locale, f, tours, defaultTour, priva
       setTimeout(() => setCopied(false), 4000);
     } catch {}
   };
+
+  if (status === "whatsapp") {
+    return (
+      <div className={`rounded-[var(--radius)] p-8 text-center ${dark ? "bg-white/5" : "bg-white border border-line"}`} role="status" aria-live="polite">
+        <div className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-[#25D366] text-white"><WhatsAppIcon className="w-8 h-8" /></div>
+        <h3 className="font-display text-3xl mt-5">{f.waTitle}</h3>
+        <p className={`mt-3 ${dark ? "text-white/75" : "text-muted"}`}>{f.waText}</p>
+        <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-wa mt-6" data-track-label={`form-${variant}`}><WhatsAppIcon /> {f.waOpen}</a>
+        <div className="mt-5">
+          <button type="button" className="underline underline-offset-4" onClick={() => setStatus("idle")}>{f.waEdit}</button>
+        </div>
+      </div>
+    );
+  }
 
   if (status === "success") {
     return (
@@ -240,9 +273,10 @@ export default function LeadForm({ variant, locale, f, tours, defaultTour, priva
 
       <div className="sm:col-span-2 flex flex-col gap-4">
         <button type="submit" className="btn btn-red w-full sm:w-auto sm:self-start" disabled={status === "sending"} aria-busy={status === "sending"}>
-          {status === "sending" ? f.sending : submitLabel ?? (variant === "contact" ? f.submitContact : f.submit)}
-          {status !== "sending" && <ArrowRight />}
+          {status === "sending" ? f.sending : waUrl ? f.waSubmit : submitLabel ?? (variant === "contact" ? f.submitContact : f.submit)}
+          {status !== "sending" && (waUrl ? <WhatsAppIcon /> : <ArrowRight />)}
         </button>
+        {waUrl && <p className={`text-sm ${dark ? "text-white/75" : "text-muted"}`}>{f.waHint}</p>}
         <p className={`text-xs ${dark ? "text-white/60" : "text-muted"}`}>
           {f.consent}{" "}
           <Link href={privacyHref} className="underline underline-offset-2">{f.consentLink}</Link>.
@@ -255,7 +289,7 @@ export default function LeadForm({ variant, locale, f, tours, defaultTour, priva
           <p className="mt-1 text-sm">{status === "fallback" ? f.notConfiguredText : f.errorText}</p>
           <div className="mt-4 flex flex-wrap gap-3">
             {waUrl ? (
-              <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn !bg-[#25D366] text-white" data-track-label={`form-fallback-${variant}`}>
+              <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-wa" data-track-label={`form-fallback-${variant}`}>
                 <WhatsAppIcon /> {f.sendViaWhatsapp}
               </a>
             ) : (

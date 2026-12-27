@@ -59,7 +59,7 @@ A few tips for first-timers:
 - Have a cold drink or soy milk on the table; it helps more than water.
 - Try "xiao mian", Chongqing's spicy noodle breakfast, and suan la fen (hot and sour sweet-potato noodles) from street stalls.
 
-![Chongqing hot pot with red chilli broth](photo:chinese-hotpot)
+![Cooking the spicy red base for hot pot](photo:chinese-hotpot)
 
 ## How many days do you need?
 

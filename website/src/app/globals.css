@@ -51,6 +51,7 @@ body {
 }
 /* Georgian has no italics or caps; keep display sizes calmer for it. */
 html[lang="ka"] .font-display { letter-spacing: -0.01em; }
+@media (max-width: 640px) { html[lang="ka"] h1.display-lg { font-size: clamp(1.4rem, 7vw, 2.4rem); } }
 html[lang="ka"] .display-xl { font-size: clamp(2.4rem, 7vw, 5.6rem); }
 html[lang="ka"] .eyebrow { letter-spacing: 0.08em; }
 
@@ -149,11 +150,15 @@ html[lang="ka"] .eyebrow { letter-spacing: 0.08em; }
     rotate(calc(var(--mx) * -0.4deg));
   transition: transform 0.6s var(--ease-out);
 }
-.hero-bg img { animation: kenburns 26s var(--ease-camera) infinite alternate; }
+.hero-bg:not(.hero-film) img { animation: kenburns 26s var(--ease-camera) infinite alternate; }
 @keyframes kenburns {
   from { transform: scale(1) translate3d(0, 0, 0); }
   to { transform: scale(1.08) translate3d(-1.5%, -1%, 0); }
 }
+/* Film hero: hardly any extra scale, so 1080p stays crisp; poster and video share the same transform */
+.hero-film { transform: translate3d(calc(var(--mx) * -8px), calc(var(--sy) * 110px + var(--my) * -6px), 0) scale(1.01); }
+@keyframes label-in { from { opacity: 0; transform: translateY(8px); } }
+.shot-label { animation: label-in 0.8s var(--ease-out); text-shadow: 0 1px 12px rgb(0 0 0 / 0.5); }
 .hero-mid {
   transform: translate3d(calc(var(--mx) * 22px), calc(var(--sy) * 40px + var(--my) * 14px), 0);
   transition: transform 0.6s var(--ease-out);
@@ -169,13 +174,8 @@ html[lang="ka"] .eyebrow { letter-spacing: 0.08em; }
 .sun-arc path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.4s var(--ease-camera) 0.4s forwards; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
-.mist {
-  background:
-    radial-gradient(60% 40% at 20% 70%, rgb(255 255 255 / 0.22), transparent 70%),
-    radial-gradient(50% 35% at 80% 60%, rgb(255 255 255 / 0.16), transparent 70%);
-  animation: mist-drift 18s ease-in-out infinite alternate;
-}
-@keyframes mist-drift { from { transform: translate3d(-4%, 0, 0); } to { transform: translate3d(4%, -2%, 0); } }
+/* Phones: the copy sits on the brightest part of the film, so it gets its own shade */
+@media (max-width: 767px) { .hero-content::before { content: ""; position: absolute; inset: -10% 0 0; z-index: -1; pointer-events: none; background: linear-gradient(0deg, rgb(0 0 0 / 0.72), rgb(0 0 0 / 0.5) 62%, transparent); } }
 
 .chip {
   display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.55rem 0.95rem; border-radius: 999px;
@@ -191,7 +191,9 @@ html[lang="ka"] .eyebrow { letter-spacing: 0.08em; }
 @keyframes cue { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(220%); } }
 
 /* ── Marquee (kinetic type band) ──────────────────────────────────── */
-.marquee { --speed: 48s; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+/* The mask sits on an inner layer so the dark band itself keeps its edges */
+.marquee { --speed: 48s; }
+.marquee-fade { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .marquee-track { display: flex; width: max-content; animation: marquee var(--speed) linear infinite; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
@@ -265,6 +267,21 @@ html[lang="ka"] .eyebrow { letter-spacing: 0.08em; }
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.07; mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 }
+
+/* ── Vertical clips ───────────────────────────────────────────────── */
+.reel { --edge: max(var(--reel-gutter, 16px), calc((100% - 1240px) / 2 + var(--reel-gutter, 16px))); padding-inline: var(--edge); scroll-padding-inline: var(--edge); scrollbar-width: none; overscroll-behavior-x: contain; }
+.reel::-webkit-scrollbar { display: none; }
+@media (min-width: 640px) { .reel { --reel-gutter: 28px; } }
+.clip-viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #000; color: #fff; }
+.clip-viewer::backdrop { background: #000; }
+.clip-viewer[open] { animation: viewer-in 0.45s var(--ease-out); }
+@keyframes viewer-in { from { opacity: 0; transform: scale(0.97); } }
+.city-copy { animation: label-in 0.7s var(--ease-out); }
+/* WhatsApp green, dark enough for white text */
+.btn-wa { background: #0e7a43; color: #fff; }
+.btn-wa:hover { background: #0b6437; }
+/* Harbin: the one cold-coloured chapter of the site */
+.harbin { background: radial-gradient(90% 80% at 85% 10%, #1d4a86 0%, transparent 65%), linear-gradient(180deg, #0a1a38, #0b1226); }
 
 /* Header */
 .site-header { transition: background-color 0.4s, box-shadow 0.4s, transform 0.5s var(--ease-out), color 0.3s; }

@@ -10,6 +10,7 @@ enquiry endpoint, ready for **Vercel**.
 /<lang>/tours/china-grand-tour-13-days/
 /<lang>/tours/winter-china-harbin-12-days/
 /<lang>/tours/china-nature-zhangjiajie-guilin-7-days/
+/<lang>/tours/shanghai-changsha-beihai-weizhou/
 /<lang>/custom-tours/                  private tours + quote form
 /<lang>/about/  /gallery/  /blog/  /blog/<slug>/  /faq/  /contacts/  /privacy/  /booking-terms/
 /sitemap.xml  /robots.txt  /manifest.webmanifest  /api/lead (POST, form endpoint)
@@ -40,18 +41,18 @@ Node.js: developed and built on **Node 26 LTS** (`.nvmrc`); works on Node 22.13+
 
 | What | Where | Status |
 |---|---|---|
-| WhatsApp number | `NEXT_PUBLIC_WHATSAPP_NUMBER` | **missing** — until set, chat buttons open Instagram DMs |
-| Phone, email | `NEXT_PUBLIC_PHONE`, `NEXT_PUBLIC_EMAIL` | missing (shown as "coming soon") |
+| WhatsApp number | `NEXT_PUBLIC_WHATSAPP_NUMBER` | set to +995 595 85 11 81 in `src/config/site.ts`; the variable overrides it |
+| Phone, email | `NEXT_PUBLIC_PHONE`, `NEXT_PUBLIC_EMAIL` | phone set in `src/config/site.ts`; email missing |
 | Instagram | `NEXT_PUBLIC_INSTAGRAM_URL` | set to instagram.com/instatour_china |
 | TikTok / Telegram / Facebook | `NEXT_PUBLIC_*_URL` | missing (icons hidden until set) |
-| Where enquiries go | Telegram bot, Resend email or webhook (see `.env.example`) | **missing** — forms fall back to WhatsApp/Instagram with the text prefilled |
+| Where enquiries go | Telegram bot, Resend email or webhook (see `.env.example`) | WhatsApp: the form opens a chat with the text prefilled and the visitor sends it. Channels in `.env.example` add an automatic copy |
 | Domain | `NEXT_PUBLIC_SITE_URL` | missing |
 | GA4 / GTM / Meta Pixel / Search Console | `NEXT_PUBLIC_GA4_ID`, `NEXT_PUBLIC_GTM_ID`, `NEXT_PUBLIC_META_PIXEL_ID`, `NEXT_PUBLIC_GSC_VERIFICATION` | missing |
 | Departure dates, day-by-day programmes | `src/data/tours.ts` | not published until confirmed |
 | Guide-interpreter languages | FAQ text in `src/i18n/dictionaries/*.ts` | currently "confirm when booking" |
 | Team photos, real reviews, company legal details | About page, privacy & booking terms | placeholders, nothing invented |
 | Payment / cancellation / refund terms | `legal.terms` in dictionaries | to be written with a lawyer |
-| Own photos from trips | `public/images/photos/` + `src/data/photo-manifest.json` | currently Wikimedia Commons (licensed, credited) |
+| Own photos from trips | `public/images/photos/` + `src/data/photo-manifest.json` | currently Pexels and Pixabay (free licences, credited) |
 
 ## Where things live
 
@@ -80,12 +81,11 @@ All content is read through three small modules: `src/data/tours.ts`, `src/lib/b
 Swap their implementations for CMS fetches (Sanity, Contentful, Strapi, Notion…) and the pages stay unchanged.
 
 ## Enquiry forms
-Three forms (tour, private tour, contact) post to `/api/lead`, which forwards each enquiry to every
-configured channel (Telegram, email via Resend, generic webhook).
+Three forms (tour, private tour, contact) open WhatsApp with the enquiry already written; the visitor taps "send".
+If a server channel is configured (Telegram, email via Resend, generic webhook) `/api/lead` also gets a copy.
 - Spam protection: hidden honeypot field + minimum fill time + per-IP rate limit.
 - Drafts are kept in the visitor's browser, so nothing is lost on an error.
-- If no channel is configured (or delivery fails) the form shows a one-tap **Send via WhatsApp**
-  (or Instagram + copy text) button with the enquiry already written.
+- WhatsApp cannot deliver without that tap; fully automatic delivery needs the WhatsApp Business API or a server channel.
 
 ## Analytics events
 Sent to GA4 / GTM / Meta Pixel when configured (`src/lib/analytics.ts`):

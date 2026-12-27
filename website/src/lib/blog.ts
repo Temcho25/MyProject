@@ -1,3 +1,4 @@
+import staticImageLoader from "./static-image-loader";
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
@@ -55,6 +56,8 @@ function slugifyHeading(text: string, used: Map<string, number>) {
 const escapeAttr = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
 function optimizedSrc(file: string, w: number) {
+  // Static hosting: the file written by scripts/build-static.mjs (1080 is not one of its widths).
+  if (process.env.STATIC_EXPORT === "1") return staticImageLoader({ src: file, width: w <= 640 ? 640 : w <= 828 ? 828 : 1280 });
   return `/_next/image?url=${encodeURIComponent(file)}&w=${w}&q=75`;
 }
 
