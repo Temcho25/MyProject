@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://insta-tour.com
+Sitemap: https://insta-tour.com/sitemap.xml
