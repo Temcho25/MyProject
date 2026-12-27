@@ -36,7 +36,7 @@ export const site = {
   analytics: {
     ga4: clean(process.env.NEXT_PUBLIC_GA4_ID) || "G-CZWR1VMCLR",
     gtm: clean(process.env.NEXT_PUBLIC_GTM_ID),
-    metrica: clean(process.env.NEXT_PUBLIC_METRICA_ID),
+    metrica: clean(process.env.NEXT_PUBLIC_METRICA_ID) || "116017635",
     metaPixel: clean(process.env.NEXT_PUBLIC_META_PIXEL_ID),
     gscVerification: clean(process.env.NEXT_PUBLIC_GSC_VERIFICATION),
   },

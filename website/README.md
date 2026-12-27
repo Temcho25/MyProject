@@ -115,7 +115,7 @@ To update:
 
 ## SEO
 - Google Search Console: domain property `insta-tour.com` (verified by a TXT record at Spaceship; keep it). GA4: `G-CZWR1VMCLR`, loaded only after the visitor agrees.
-- Yandex Webmaster is verified by `public/yandex_554e230017ffa620.html`; Metrica number goes into `src/config/site.ts` (`metrica`).
+- Yandex Webmaster is verified by `public/yandex_554e230017ffa620.html`; Metrica counter: `116017635` (`src/config/site.ts`), also loaded only after consent.
 - IndexNow key: `public/b92ac9c63f5d4c61aca668a8eaa16cbd.txt`. `/llms.txt` and `robots.txt` are generated from the site data.
 - When static pages change, bump `PAGES_UPDATED` in `src/app/sitemap.ts`.
 - `vercel.json` sends the old insta-tour.vercel.app address to insta-tour.com.
