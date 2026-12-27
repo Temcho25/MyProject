@@ -6,8 +6,8 @@ RewriteEngine On
 # One address: https, no www. ACME checks for the certificate stay on http.
 RewriteCond %{REQUEST_URI} !^/\.well-known/
 RewriteCond %{HTTPS} !=on [OR]
-RewriteCond %{HTTP_HOST} ^www\. [NC]
-RewriteRule ^ https://insta-tour.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} !^insta-tour\.com$ [NC]
+RewriteRule ^(.*)$ https://insta-tour.com/$1 [R=301,L]
 # Russian is the default language.
 RewriteRule ^$ /ru/ [R=302,L]
 

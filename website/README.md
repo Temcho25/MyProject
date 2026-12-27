@@ -104,3 +104,11 @@ Custom, dependency-free motion system (`src/components/MotionController.tsx` + `
 layered hero "camera" (photo / mist + brand sun-arc / foreground chips moving at different speeds,
 motion blur tied to scroll speed), kinetic headline, focus-pull reveals, mask wipes, drawing route
 lines and a kinetic type marquee. Respects `prefers-reduced-motion`. Storyboard: `docs/MOTION.md`.
+
+## Live site: insta-tour.com (RE:HOST, cPanel)
+The domain is registered at Spaceship (A records `@` and `www` → 142.132.203.78). Files live in
+`~/public_html/insta-tour.com` of the same hosting account as legal-georgia.ge: never empty `public_html`.
+To update:
+1. `npm run build:static` makes `out/` (also `site.zip`).
+2. Push the content of `out/` to the branch `insta-tour-live`.
+3. In the RE:HOST terminal: `curl -fsSL https://codeload.github.com/Temcho25/MyProject/tar.gz/refs/heads/insta-tour-live | tar xz --strip-components=1 -C ~/public_html/insta-tour.com`
